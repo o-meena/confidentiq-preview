@@ -1,8 +1,11 @@
 /* ConfidentIQ website, part two: the blocks pages are built from. styles.css holds the tokens, base, header and footer and must load first. */
 
 /* Hero */
-.hero { padding: clamp(3rem, 7vw, 6rem) 0 clamp(3rem, 6vw, 5rem); }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.hero { padding: 0 0 clamp(3rem, 6vw, 5rem); }
+/* Every page starts the same distance below the header, whatever its first block is. */
+main > :first-child { padding-top: clamp(2.5rem, 5vw, 4rem); }
+/* Top-aligned: the heading must not slide down the page when the figure beside it is tall. */
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
 .hero-copy > * + * { margin-top: 1.5rem; }
 .hero-copy .actions { margin-top: 2.25rem; }
 .lead { font-size: clamp(1.125rem, 0.5vw + 1rem, 1.3rem); line-height: 1.5; color: var(--text); max-width: 34em; text-wrap: wrap; }
@@ -59,10 +62,9 @@ figure.panel { margin: 0; }
 }
 
 /* Alternating text and figure rows */
-.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5.5rem); align-items: center; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5.5rem); align-items: start; }
 .row + .row { margin-top: clamp(4rem, 9vw, 7.5rem); }
 .row--flip .row-copy { order: 2; }
-.row--top { align-items: start; }
 .row-copy > * + * { margin-top: 1.1rem; }
 .row-copy h2 { font-size: clamp(1.7rem, 1.8vw + 1rem, 2.4rem); }
 .row-copy .link-arrow { margin-top: 1.6rem; }
@@ -81,7 +83,7 @@ figure.panel { margin: 0; }
 
 /* Option cards: deployment models, hierarchy topologies */
 .options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1rem; }
-.option--note { background: none; border: 0; align-self: center; padding: 0 1.6rem; }
+.option--note { padding: calc(1.6rem + 1px); }
 .option { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; }
 .option h3 + p { margin-top: 0.6rem; }
 .option .meta { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.9375rem; color: var(--muted); }
@@ -142,7 +144,7 @@ figure.panel { margin: 0; }
 
 /* Form */
 .form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.25rem, 3vw, 2.25rem); display: grid; gap: 1.1rem; }
-.form-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.form-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; align-items: start; }
 @media (max-width: 560px) { .form-pair { grid-template-columns: 1fr; } }
 .field { display: grid; gap: 0.4rem; }
 .field label { font-weight: 600; font-size: 0.9375rem; color: var(--ink); }
@@ -163,7 +165,8 @@ figure.panel { margin: 0; }
   background-size: 0.375rem 0.375rem; background-repeat: no-repeat;
 }
 .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
-.field input:user-invalid, .field textarea:user-invalid { border-color: var(--danger); }
+.field input:user-invalid, .field select:user-invalid, .field textarea:user-invalid { border-color: var(--danger); }
+.form-status { font-size: 0.9375rem; color: var(--danger); }
 .form .consent { font-size: 0.9rem; color: var(--muted); }
 .form .btn { justify-self: start; }
 .hp { position: absolute; left: -100vw; }
