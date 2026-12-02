@@ -5,6 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
 <title>Talk to us - ConfidentIQ</title>
 <meta name="description" content="Send ConfidentIQ an enquiry about Enterprise PKI, Micro CA, ConfidentIQ IVIP, post-quantum cryptography or professional services. We reply by email.">
 <link rel="canonical" href="https://www.confidentiq.com/contact">
@@ -16,7 +17,9 @@
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
 <link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
 <script src="theme.js"></script>
 <script src="form.js" defer></script>
 </head>
@@ -24,7 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="header-bar night">
     <a class="brand" href="./" aria-label="ConfidentIQ home">
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
       <span>ConfidentIQ</span>
@@ -71,7 +74,7 @@
       </button>
       <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
       <details class="menu">
-        <summary>Menu</summary>
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
         <nav class="menu-links" aria-label="Main, small screens">
           <p class="menu-group">Products</p>
           <a href="ivip">ConfidentIQ IVIP</a>
@@ -84,13 +87,15 @@
           <a href="solutions#devices">Device and IoT identity</a>
           <a href="solutions#ai-agents">AI agent identity</a>
           <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
           <a href="solutions">All solutions</a>
           <p class="menu-group">Services and resources</p>
           <a href="services">Professional services</a>
           <a href="resources">Resources</a>
           <p class="menu-group">Company</p>
           <a href="company">About ConfidentIQ</a>
-          <a href="contact">Contact us</a>
+          <a href="contact" aria-current="page">Contact us</a>
+          <a href="privacy">Privacy notice</a>
         </nav>
       </details>
     </div>
@@ -99,74 +104,77 @@
 
 <main id="main">
 
-  <section class="section">
-    <div class="wrap split">
-      <div class="split-copy">
-        <h1>Talk to us</h1>
-        <p class="lead">Tell us what you run today and where it needs to go. Your enquiry reaches the team that builds the products, and we reply by email.</p>
-        <p>A first conversation usually covers three things.</p>
-        <ul class="checks">
-          <li><strong>What you run today.</strong> Your certificate authorities, the certificates in use and the systems that depend on them.</li>
-          <li><strong>Where the trust boundary must sit.</strong> Which keys and services have to stay on your own machines, and which rules decide that.</li>
-          <li><strong>Which deployment model fits.</strong> Customer-hosted, air-gapped, SaaS or managed operation.</li>
-        </ul>
-        <p>Prefer email? Write to <a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>.</p>
+<section class="hero hero--full night">
+    <div class="wrap">
+      <div class="hero-grid hero-grid--top">
+        <div class="hero-copy">
+          <p class="eyebrow">Contact</p>
+          <h1>Talk to us</h1>
+          <p class="lead">Tell us what you run today and where it needs to go. Your enquiry reaches the team that builds the products, and we reply by email.</p>
+          <h2 class="hero-sub">A first conversation usually covers three things.</h2>
+          <ul class="checks">
+            <li><strong>What you run today.</strong> Your certificate authorities, the certificates in use and the systems that depend on them.</li>
+            <li><strong>Where the trust boundary must sit.</strong> Which keys and services have to stay on your own machines, and which rules decide that.</li>
+            <li><strong>Which deployment model fits.</strong> Customer-hosted, air-gapped, SaaS or managed operation.</li>
+          </ul>
+          <p>Prefer email? Write to <a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>.</p>
+        </div>
+
+        <form class="form day" action="https://api.web3forms.com/submit" method="POST" aria-label="Enquiry">
+          <!-- Web3Forms access key. It is public by design and safe to commit: all it can do is send an enquiry to our mailbox. -->
+          <input type="hidden" name="access_key" value="942e4636-1cb4-4971-9f57-6b7bc7e4a7ae">
+          <input type="hidden" name="subject" value="New enquiry from confidentiq.com">
+          <input type="hidden" name="from_name" value="ConfidentIQ website">
+          <input type="hidden" name="redirect" value="https://www.confidentiq.com/thanks">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-pair">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100" pattern=".*\S.*" title="Your full name">
+            </div>
+            <div class="field">
+              <label for="f-email">Work email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254" spellcheck="false" autocapitalize="off" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" title="An address at your company, such as name@company.com">
+            </div>
+          </div>
+          <div class="form-pair">
+            <div class="field">
+              <label for="f-company">Company</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization" required maxlength="100" pattern=".*\S.*" title="The name of your company">
+            </div>
+            <div class="field">
+              <label for="f-title">Job title <span class="opt">optional</span></label>
+              <input id="f-title" name="job_title" type="text" autocomplete="organization-title" maxlength="100">
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-interest">What would you like to talk about?</label>
+            <select id="f-interest" name="interest" required>
+              <option value="">Choose a topic</option>
+              <option>Enterprise PKI</option>
+              <option>Micro CA</option>
+              <option>ConfidentIQ IVIP</option>
+              <option>Post-quantum cryptography</option>
+              <option>Professional services and managed PKI</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Message <span class="opt">optional</span></label>
+            <textarea id="f-message" name="message" rows="5" maxlength="5000"></textarea>
+          </div>
+          <p class="consent">By sending this form you agree that we use these details to answer your enquiry. See the <a href="privacy">privacy notice</a>.</p>
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+          <p class="form-status" role="alert" hidden>Your enquiry could not be sent. Please try again, or write to <a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>.</p>
+        </form>
       </div>
-
-      <form class="form" action="https://api.web3forms.com/submit" method="POST" aria-label="Enquiry">
-        <!-- Web3Forms access key. It is public by design and safe to commit: all it can do is send an enquiry to our mailbox. -->
-        <input type="hidden" name="access_key" value="942e4636-1cb4-4971-9f57-6b7bc7e4a7ae">
-        <input type="hidden" name="subject" value="New enquiry from confidentiq.com">
-        <input type="hidden" name="from_name" value="ConfidentIQ website">
-        <input type="hidden" name="redirect" value="https://www.confidentiq.com/thanks">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-        <div class="form-pair">
-          <div class="field">
-            <label for="f-name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100" pattern=".*\S.*" title="Your full name">
-          </div>
-          <div class="field">
-            <label for="f-email">Work email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254" spellcheck="false" autocapitalize="off" pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}" title="An address at your company, such as name@company.com">
-          </div>
-        </div>
-        <div class="form-pair">
-          <div class="field">
-            <label for="f-company">Company</label>
-            <input id="f-company" name="company" type="text" autocomplete="organization" required maxlength="100" pattern=".*\S.*" title="The name of your company">
-          </div>
-          <div class="field">
-            <label for="f-title">Job title <span class="opt">optional</span></label>
-            <input id="f-title" name="job_title" type="text" autocomplete="organization-title" maxlength="100">
-          </div>
-        </div>
-        <div class="field">
-          <label for="f-interest">What would you like to talk about?</label>
-          <select id="f-interest" name="interest" required>
-            <option value="">Choose a topic</option>
-            <option>Enterprise PKI</option>
-            <option>Micro CA</option>
-            <option>ConfidentIQ IVIP</option>
-            <option>Post-quantum cryptography</option>
-            <option>Professional services and managed PKI</option>
-            <option>Something else</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="f-message">Message <span class="opt">optional</span></label>
-          <textarea id="f-message" name="message" rows="5" maxlength="5000"></textarea>
-        </div>
-        <p class="consent">By sending this form you agree that we use these details to answer your enquiry. See the <a href="privacy">privacy notice</a>.</p>
-        <button class="btn btn-primary" type="submit">Send enquiry</button>
-        <p class="form-status" role="alert" hidden>Your enquiry could not be sent. Please try again, or write to <a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a>.</p>
-      </form>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer night">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">

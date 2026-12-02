@@ -5,6 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
 <title>Professional services and managed PKI - ConfidentIQ</title>
 <meta name="description" content="PKI design and advisory, CA ceremonies and managed PKI operations from ConfidentIQ, with responsibilities between you and our operations team written down.">
 <link rel="canonical" href="https://www.confidentiq.com/services">
@@ -16,14 +17,16 @@
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
 <link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
 <script src="theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="header-bar night">
     <a class="brand" href="./" aria-label="ConfidentIQ home">
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
       <span>ConfidentIQ</span>
@@ -70,7 +73,7 @@
       </button>
       <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
       <details class="menu">
-        <summary>Menu</summary>
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
         <nav class="menu-links" aria-label="Main, small screens">
           <p class="menu-group">Products</p>
           <a href="ivip">ConfidentIQ IVIP</a>
@@ -83,13 +86,15 @@
           <a href="solutions#devices">Device and IoT identity</a>
           <a href="solutions#ai-agents">AI agent identity</a>
           <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
           <a href="solutions">All solutions</a>
           <p class="menu-group">Services and resources</p>
-          <a href="services">Professional services</a>
+          <a href="services" aria-current="page">Professional services</a>
           <a href="resources">Resources</a>
           <p class="menu-group">Company</p>
           <a href="company">About ConfidentIQ</a>
           <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
         </nav>
       </details>
     </div>
@@ -98,9 +103,10 @@
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap hero-grid">
+<section class="hero hero--plain night">
+    <div class="wrap">
       <div class="hero-copy">
+        <p class="eyebrow">Professional services and managed PKI</p>
         <h1>An experienced PKI team, working alongside yours.</h1>
         <p class="lead">We design the trust model with you, run the CA ceremonies and can take on the day-to-day care of your certificate authorities under a documented responsibility agreement. You keep policy authority, business ownership and visibility.</p>
         <div class="actions">
@@ -108,9 +114,9 @@
           <a class="btn btn-secondary" href="#managed">See managed PKI <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
       </div>
-      <div class="panel">
+      <div class="hero-journey">
         <h2>A guided PKI adoption journey</h2>
-        <ol class="steps steps--stack">
+        <ol class="steps">
           <li><strong>Discover and assess</strong><span>Current CA landscape, certificate inventory, critical applications, compliance and jurisdiction requirements.</span></li>
           <li><strong>Architect and govern</strong><span>Trust model, deployment choice, CA hierarchy, HSM selection, access roles, policies, CPS and operating responsibilities.</span></li>
           <li><strong>Establish trust</strong><span>Controlled root ceremony, intermediates, signing service, OCSP and CRL, backup and disaster recovery, verification baseline.</span></li>
@@ -122,9 +128,10 @@
     </div>
   </section>
 
-  <section class="section section--flush" aria-labelledby="design-h">
+  <section class="section" aria-labelledby="design-h">
     <div class="wrap split">
-      <div class="split-copy">
+      <div class="split-copy split-copy--sticky">
+        <p class="eyebrow">01 / Design</p>
         <h2 id="design-h">PKI design and advisory</h2>
         <p>The first stages of an engagement settle the decisions that everything else rests on: the trust model, the deployment choice, the CA hierarchy and where each key is held.</p>
         <p>We work through them with your team in a design workshop and record the results, so that the policies, the certification practice statement (CPS) and the operating responsibilities are written down before a CA is commissioned.</p>
@@ -143,6 +150,7 @@
   <section class="section section--tint" aria-labelledby="ceremonies-h">
     <div class="wrap row">
       <div class="row-copy">
+        <p class="eyebrow">02 / Ceremonies</p>
         <h2 id="ceremonies-h">CA ceremonies</h2>
         <p>A certificate authority begins with a ceremony. We run root and subordinate CA ceremonies, commission the issuers beneath them, and return for renewal and rollover.</p>
         <p>You approve the custody boundary. We execute the ceremonies and operations assigned to us within it.</p>
@@ -160,11 +168,16 @@
 
   <section class="section" id="managed" aria-labelledby="managed-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="managed-h">Managed PKI</h2>
-        <p>An experienced PKI team takes on the day-to-day care of your certificate authorities and the trust services around them. You delegate routine and specialist operations under a documented responsibility agreement.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">03 / Operations</p>
+          <h2 id="managed-h">Managed PKI</h2>
+        </div>
+        <div>
+          <p>An experienced PKI team takes on the day-to-day care of your certificate authorities and the trust services around them. You delegate routine and specialist operations under a documented responsibility agreement.</p>
+        </div>
       </div>
-      <dl class="spec">
+      <dl class="spec spec--cards spec--3">
         <div><dt>Design and planning</dt><dd>PKI design workshop, trust architecture, CA hierarchy, key custody planning and certificate profile baseline.</dd></div>
         <div><dt>Ceremonies and commissioning</dt><dd>Root and subordinate CA ceremonies, issuer commissioning, CA renewal and rollover, and recovery preparedness.</dd></div>
         <div><dt>Onboarding and automation</dt><dd>Enrolment service onboarding, certificate lifecycle workflows, automation integration and application enablement.</dd></div>
@@ -175,11 +188,16 @@
     </div>
   </section>
 
-  <section class="section section--tint" aria-labelledby="resp-h">
+  <section class="section section--night night" aria-labelledby="resp-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="resp-h">Operating responsibilities, clearly defined</h2>
-        <p>Managed operation does not move accountability. The agreement states, line by line, what stays with you and what ConfidentIQ operations carries out.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Who does what</p>
+          <h2 id="resp-h">Operating responsibilities, clearly defined</h2>
+        </div>
+        <div>
+          <p>Managed operation does not move accountability. The agreement states, line by line, what stays with you and what ConfidentIQ operations carries out.</p>
+        </div>
       </div>
       <div class="panel">
         <div class="table-scroll" role="region" aria-labelledby="resp-h" tabindex="0">
@@ -196,42 +214,51 @@
           </table>
         </div>
       </div>
-      <p class="prose" style="margin-top:1.75rem">Service tiers are tailored by hours of coverage, response objectives, authority complexity, issuer and device volumes, HSM arrangements and residency. Service level commitments, recovery time objectives and responsibility boundaries are set in a customer-specific service schedule.</p>
+      <p class="note" style="max-width:46rem;margin-top:1.75rem">Service tiers are tailored by hours of coverage, response objectives, authority complexity, issuer and device volumes, HSM arrangements and residency. Service level commitments, recovery time objectives and responsibility boundaries are set in a customer-specific service schedule.</p>
     </div>
   </section>
 
   <section class="section" aria-labelledby="products-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="products-h">The products behind the services</h2>
-        <p>The services are scoped around what you run. Each product, and the post-quantum migration work, has its own page.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">What the services run on</p>
+          <h2 id="products-h">The products behind the services</h2>
+        </div>
+        <div>
+          <p>The services are scoped around what you run. Each product, and the post-quantum migration work, has its own page.</p>
+        </div>
       </div>
-      <div class="index">
-        <a class="index-row" href="enterprise-pki">
+      <div class="cards cards--4">
+        <a class="card" href="enterprise-pki">
+          <span class="card-kicker">Product</span>
           <h3>Enterprise PKI</h3>
           <p>The certificate authority platform these services design, commission and operate, whether it is managed by us or run by you.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="micro-ca">
+        <a class="card" href="micro-ca">
+          <span class="card-kicker">Product</span>
           <h3>Micro CA</h3>
           <p>A small certificate authority at the plant, the store or the fleet, issuing locally under a policy set centrally.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="post-quantum">
+        <a class="card" href="post-quantum">
+          <span class="card-kicker">Service</span>
           <h3>Post-quantum cryptography</h3>
           <p>Compatibility-led migration guidance: test what your systems can accept, then move to quantum-safe algorithms in stages.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="ivip">
+        <a class="card" href="ivip">
+          <span class="card-kicker">Product</span>
           <h3>ConfidentIQ IVIP</h3>
           <p>One picture of every non-human identity, credential and key: who owns it, what depends on it and what to fix first.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
       </div>
     </div>
   </section>
 
-  <section class="band" aria-labelledby="talk-h">
+  <section class="band night" aria-labelledby="talk-h">
     <div class="wrap">
       <h2 id="talk-h">Start with a design conversation.</h2>
       <p>Tell us what you run today and which decisions are still open. We will reply by email.</p>
@@ -244,7 +271,7 @@
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer night">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">

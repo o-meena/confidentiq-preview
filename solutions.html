@@ -5,6 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
 <title>Solutions - By need and by industry | ConfidentIQ</title>
 <meta name="description" content="Prevent certificate outages, prepare for post-quantum cryptography, keep PKI air-gapped or sovereign, give every device an identity, govern AI agent identities and show auditors the evidence. ConfidentIQ solutions by need and by industry.">
 <link rel="canonical" href="https://www.confidentiq.com/solutions">
@@ -16,14 +17,16 @@
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
 <link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
 <script src="theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="header-bar night">
     <a class="brand" href="./" aria-label="ConfidentIQ home">
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
       <span>ConfidentIQ</span>
@@ -70,7 +73,7 @@
       </button>
       <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
       <details class="menu">
-        <summary>Menu</summary>
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
         <nav class="menu-links" aria-label="Main, small screens">
           <p class="menu-group">Products</p>
           <a href="ivip">ConfidentIQ IVIP</a>
@@ -83,13 +86,15 @@
           <a href="solutions#devices">Device and IoT identity</a>
           <a href="solutions#ai-agents">AI agent identity</a>
           <a href="solutions#evidence">Audit evidence</a>
-          <a href="solutions">All solutions</a>
+          <a href="solutions#industries">By industry</a>
+          <a href="solutions" aria-current="page">All solutions</a>
           <p class="menu-group">Services and resources</p>
           <a href="services">Professional services</a>
           <a href="resources">Resources</a>
           <p class="menu-group">Company</p>
           <a href="company">About ConfidentIQ</a>
           <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
         </nav>
       </details>
     </div>
@@ -98,174 +103,211 @@
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Start from the problem you have.</h1>
-        <p class="lead">Few teams set out to buy a certificate authority or an inventory. They arrive with an expired certificate, an audit question, a plant full of devices or a cryptographic migration to plan. Each need here is answered by one or more ConfidentIQ products and services.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="contact">Talk to us</a>
-          <a class="btn btn-secondary" href="#needs">See the six needs</a>
+<section class="hero night">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Solutions</p>
+          <h1>Start from the problem you have.</h1>
+          <p class="lead">Few teams set out to buy a certificate authority or an inventory. They arrive with an expired certificate, an audit question, a plant full of devices or a cryptographic migration to plan. Each need here is answered by one or more ConfidentIQ products and services.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact">Talk to us</a>
+            <a class="btn btn-secondary" href="#needs">See the six needs <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="panel">
-        <h2>Six needs, and what answers each</h2>
-        <ul class="ruled">
-          <li><strong><a href="#outages">Prevent certificate outages</a></strong><span>ConfidentIQ IVIP and Enterprise PKI</span></li>
-          <li><strong><a href="#post-quantum">Prepare for post-quantum cryptography</a></strong><span>ConfidentIQ IVIP, Enterprise PKI, Micro CA and professional services</span></li>
-          <li><strong><a href="#sovereign">Keep PKI air-gapped or sovereign</a></strong><span>Enterprise PKI, Micro CA and CA ceremonies</span></li>
-          <li><strong><a href="#devices">Give every device an identity</a></strong><span>Micro CA under an Enterprise PKI root</span></li>
-          <li><strong><a href="#ai-agents">Govern non-human and AI agent identities</a></strong><span>ConfidentIQ IVIP and Enterprise PKI</span></li>
-          <li><strong><a href="#evidence">Show auditors the evidence</a></strong><span>ConfidentIQ IVIP, Enterprise PKI and managed PKI</span></li>
-        </ul>
+        <div class="hero-figure">
+          <h2>Six needs, and what answers each</h2>
+          <ul class="links">
+            <li><a href="#outages"><strong>Prevent certificate outages</strong><span>ConfidentIQ IVIP and Enterprise PKI</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+            <li><a href="#post-quantum"><strong>Prepare for post-quantum cryptography</strong><span>ConfidentIQ IVIP, Enterprise PKI, Micro CA and professional services</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+            <li><a href="#sovereign"><strong>Keep PKI air-gapped or sovereign</strong><span>Enterprise PKI, Micro CA and CA ceremonies</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+            <li><a href="#devices"><strong>Give every device an identity</strong><span>Micro CA under an Enterprise PKI root</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+            <li><a href="#ai-agents"><strong>Govern non-human and AI agent identities</strong><span>ConfidentIQ IVIP and Enterprise PKI</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+            <li><a href="#evidence"><strong>Show auditors the evidence</strong><span>ConfidentIQ IVIP, Enterprise PKI and managed PKI</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" id="needs" aria-labelledby="needs-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="needs-h">By need</h2>
-        <p>Six problems, each stated the way it reaches a security or PKI team, with what is used to answer it.</p>
-      </div>
-
-      <div class="row" id="outages">
-        <div class="row-copy">
-          <h2>Prevent certificate outages.</h2>
-          <p>A certificate expires and the application behind it stops. It is usually a certificate that no tool tracked, that nobody owned, or that somebody had to renew by hand.</p>
-          <p><a href="ivip">ConfidentIQ IVIP</a> puts every certificate on one map, with its expiry date, the application it serves and the person who answers for it. Enterprise PKI then issues and renews through its REST API, ACME, EST and SCEP, so a renewal does not wait for a ticket.</p>
-          <a class="link-arrow" href="enterprise-pki#enrolment">See enrolment in Enterprise PKI <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">By need</p>
+          <h2 id="needs-h">Six problems, and what answers each.</h2>
         </div>
-        <div class="panel">
-          <table class="table" aria-label="Causes of a certificate outage and what prevents each">
-            <thead><tr><th scope="col">Why it expired</th><th scope="col">What prevents it</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">No tool tracked it</th><td>ConfidentIQ IVIP reads the certificate authorities and certificate managers you already run, and holds one list</td></tr>
-              <tr><th scope="row">Nobody owned it</th><td>Each certificate is joined to its application and to an owner, who confirms it</td></tr>
-              <tr><th scope="row">Renewal was manual</th><td>Enterprise PKI issues and renews through REST, ACME, EST and SCEP under one policy pipeline</td></tr>
-              <tr><th scope="row">Nobody saw it coming</th><td>Expiry forecasting flags likely incidents from renewal history and the live inventory</td></tr>
-              <tr><th scope="row">The renewal failed silently</th><td>Dashboards show failed issuance and critical certificates that are not renewing</td></tr>
-            </tbody>
-          </table>
-          <p class="figure-note">ConfidentIQ IVIP holds no keys and sits in no login or issuance path.</p>
+        <div>
+          <p>Each one is stated the way it reaches a security or PKI team, with what is used to answer it.</p>
         </div>
       </div>
 
-      <div class="row row--flip" id="post-quantum">
-        <div class="row-copy">
-          <h2>Prepare for post&#8209;quantum cryptography.</h2>
-          <p>Public-key algorithms sit in applications, networks, devices, signing pipelines and certificates. Moving them is not a single switch, and it is not only a PKI matter.</p>
-          <p>ConfidentIQ IVIP builds the cryptographic inventory and ranks each asset against two deadlines, one for key establishment and one for signatures. Enterprise PKI and Micro CA issue classical, post-quantum and hybrid profiles, and our professional services team runs the testing and the cutover alongside yours.</p>
-          <a class="link-arrow" href="post-quantum">Read the post-quantum approach <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <article class="need" id="outages">
+        <div class="row">
+          <div class="row-copy">
+            <p class="card-num">01</p>
+            <h3>Prevent certificate outages.</h3>
+            <p class="need-problem">A certificate expires and the application behind it stops. It is usually a certificate that no tool tracked, that nobody owned, or that somebody had to renew by hand.</p>
+            <p><a href="ivip">ConfidentIQ IVIP</a> puts every certificate on one map, with its expiry date, the application it serves and the person who answers for it. Enterprise PKI then issues and renews through its REST API, ACME, EST and SCEP, so a renewal does not wait for a ticket.</p>
+            <dl class="answered"><dt>Answered by</dt><dd>ConfidentIQ IVIP</dd><dd>Enterprise PKI</dd></dl>
+            <a class="link-arrow" href="enterprise-pki#enrolment">See enrolment in Enterprise PKI <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+          <div class="panel">
+            <table class="table" aria-label="Causes of a certificate outage and what prevents each">
+              <thead><tr><th scope="col">Why it expired</th><th scope="col">What prevents it</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">No tool tracked it</th><td>ConfidentIQ IVIP reads the certificate authorities and certificate managers you already run, and holds one list</td></tr>
+                <tr><th scope="row">Nobody owned it</th><td>Each certificate is joined to its application and to an owner, who confirms it</td></tr>
+                <tr><th scope="row">Renewal was manual</th><td>Enterprise PKI issues and renews through REST, ACME, EST and SCEP under one policy pipeline</td></tr>
+                <tr><th scope="row">Nobody saw it coming</th><td>Expiry forecasting flags likely incidents from renewal history and the live inventory</td></tr>
+                <tr><th scope="row">The renewal failed silently</th><td>Dashboards show failed issuance and critical certificates that are not renewing</td></tr>
+              </tbody>
+            </table>
+            <p class="figure-note">ConfidentIQ IVIP holds no keys and sits in no login or issuance path.</p>
+          </div>
         </div>
-        <div class="panel">
-          <h3>Six stages, for every part of the estate</h3>
-          <ol class="steps">
-            <li><strong>Discover</strong><span>Inventory algorithms, keys, certificates, firmware and HSM capabilities</span></li>
-            <li><strong>Classify</strong><span>Rank by risk, business impact and confidentiality lifetime</span></li>
-            <li><strong>Design</strong><span>Choose classical, post-quantum or hybrid profiles</span></li>
-            <li><strong>Validate</strong><span>Test size, performance and relying-party compatibility</span></li>
-            <li><strong>Migrate</strong><span>Change enrolment profiles in phases, each with a way back</span></li>
-            <li><strong>Operate</strong><span>Keep inventory and policy current</span></li>
-          </ol>
-          <p class="figure-note">Nothing is switched on in production before it has been through the stage in front of it.</p>
-        </div>
-      </div>
+      </article>
 
-      <div class="row" id="sovereign">
-        <div class="row-copy">
-          <h2>Keep PKI air&#8209;gapped or sovereign.</h2>
-          <p>Some roots must never touch a network. Some keys, records and backups must never leave a site or a jurisdiction.</p>
-          <p>Enterprise PKI separates the trust topology from the place its services run. The root can stay offline in a controlled environment while issuing CAs, status services, the database and the HSM run in your own data centre, private cloud or disconnected network. A site that must stand alone can anchor its own trust with Micro CA.</p>
-          <a class="link-arrow" href="enterprise-pki#deploy">See the deployment models <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <article class="need" id="post-quantum">
+        <div class="row">
+          <div class="row-copy">
+            <p class="card-num">02</p>
+            <h3>Prepare for post&#8209;quantum cryptography.</h3>
+            <p class="need-problem">Public-key algorithms sit in applications, networks, devices, signing pipelines and certificates. Moving them is not a single switch, and it is not only a PKI matter.</p>
+            <p>ConfidentIQ IVIP builds the cryptographic inventory and ranks each asset against two deadlines, one for key establishment and one for signatures. Enterprise PKI and Micro CA issue classical, post-quantum and hybrid profiles, and our professional services team runs the testing and the cutover alongside yours.</p>
+            <dl class="answered"><dt>Answered by</dt><dd>ConfidentIQ IVIP</dd><dd>Enterprise PKI</dd><dd>Micro CA</dd><dd>Professional services</dd></dl>
+            <a class="link-arrow" href="post-quantum">Read the post-quantum approach <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+          <div class="panel">
+            <h4>Six stages, for every part of the estate</h4>
+            <ol class="steps steps--stack">
+              <li><strong>Discover</strong><span>Inventory algorithms, keys, certificates, firmware and HSM capabilities</span></li>
+              <li><strong>Classify</strong><span>Rank by risk, business impact and confidentiality lifetime</span></li>
+              <li><strong>Design</strong><span>Choose classical, post-quantum or hybrid profiles</span></li>
+              <li><strong>Validate</strong><span>Test size, performance and relying-party compatibility</span></li>
+              <li><strong>Migrate</strong><span>Change enrolment profiles in phases, each with a way back</span></li>
+              <li><strong>Operate</strong><span>Keep inventory and policy current</span></li>
+            </ol>
+            <p class="figure-note">Nothing is switched on in production before it has been through the stage in front of it.</p>
+          </div>
         </div>
-        <div class="panel">
-          <h3>Inside your boundary</h3>
-          <ul class="ruled">
-            <li><strong>Offline root</strong><span>No inbound network connectivity and no always-on service. Root keys stay within the provider you approve.</span></li>
-            <li><strong>Fully local deployment</strong><span>Issuing CAs, database, HSM, OCSP, CRL and disaster recovery on machines you choose</span></li>
-            <li><strong>Data residency</strong><span>Traffic, keys, audit material, recovery copies and certificate records stay within the jurisdictions you define</span></li>
-            <li><strong>Ceremonies</strong><span>Restricted physical access, witnesses and split responsibilities. Requests and signed CA certificates move on controlled media.</span></li>
-            <li><strong>Recovery</strong><span>Offline roots are recovered through a ceremony, never reactivated by automation</span></li>
-          </ul>
-        </div>
-      </div>
+      </article>
 
-      <div class="row row--flip" id="devices">
-        <div class="row-copy">
-          <h2>Give every device an identity.</h2>
-          <p>A plant, a store or a fleet can hold hundreds to thousands of devices, often on a link that drops. A central signer is too far away for them, and many older devices cannot enrol at all.</p>
-          <p>Micro CA is a small certificate authority placed at the site. It issues locally under a signed policy set centrally, and keeps issuing through an approved disconnection window, within quotas and validity limits. Legacy devices are reached through a protocol gateway, and issuance can be coordinated with device registration in cloud IoT services.</p>
-          <a class="link-arrow" href="micro-ca">Explore Micro CA <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <article class="need" id="sovereign">
+        <div class="row">
+          <div class="row-copy">
+            <p class="card-num">03</p>
+            <h3>Keep PKI air&#8209;gapped or sovereign.</h3>
+            <p class="need-problem">Some roots must never touch a network. Some keys, records and backups must never leave a site or a jurisdiction.</p>
+            <p>Enterprise PKI separates the trust topology from the place its services run. The root can stay offline in a controlled environment while issuing CAs, status services, the database and the HSM run in your own data centre, private cloud or disconnected network. A site that must stand alone can anchor its own trust with Micro CA.</p>
+            <dl class="answered"><dt>Answered by</dt><dd>Enterprise PKI</dd><dd>Micro CA</dd><dd>CA ceremonies</dd></dl>
+            <a class="link-arrow" href="enterprise-pki#deploy">See the deployment models <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+          <div class="panel">
+            <h4>Inside your boundary</h4>
+            <ul class="ruled">
+              <li><strong>Offline root</strong><span>No inbound network connectivity and no always-on service. Root keys stay within the provider you approve.</span></li>
+              <li><strong>Fully local deployment</strong><span>Issuing CAs, database, HSM, OCSP, CRL and disaster recovery on machines you choose</span></li>
+              <li><strong>Data residency</strong><span>Traffic, keys, audit material, recovery copies and certificate records stay within the jurisdictions you define</span></li>
+              <li><strong>Ceremonies</strong><span>Restricted physical access, witnesses and split responsibilities. Requests and signed CA certificates move on controlled media.</span></li>
+              <li><strong>Recovery</strong><span>Offline roots are recovered through a ceremony, never reactivated by automation</span></li>
+            </ul>
+          </div>
         </div>
-        <div class="panel">
-          <table class="table" aria-label="Kinds of device and how each gets its identity">
-            <thead><tr><th scope="col">Kind of device</th><th scope="col">How it gets its identity</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Modern devices and workloads</th><td>The device creates its own key and sends a request over EST, SCEP or an HTTPS API</td></tr>
-              <tr><th scope="row">Constrained devices</th><td>The request travels over authenticated MQTT topics to the same issuing core</td></tr>
-              <tr><th scope="row">Devices on a production line</th><td>Batch enrolment by lot, serial number or ECU type, under line-specific profiles</td></tr>
-              <tr><th scope="row">Legacy devices</th><td>A protocol gateway maps the device to an identity and authenticates upstream with mutual TLS</td></tr>
-              <tr><th scope="row">Cloud-connected devices</th><td>Certificate issuance is coordinated with device registration in the cloud IoT service</td></tr>
-            </tbody>
-          </table>
-          <p class="figure-note">A gateway protects the upstream connection. It does not encrypt the hop to the legacy device or upgrade the cryptography of the device itself.</p>
-        </div>
-      </div>
+      </article>
 
-      <div class="row" id="ai-agents">
-        <div class="row-copy">
-          <h2>Govern non-human and AI agent identities.</h2>
-          <p>Service accounts, workloads, pipelines and AI agents hold credentials created by many teams in many tools. An agent acts on behalf of someone, and often nobody can say who.</p>
-          <p>ConfidentIQ IVIP lists every non-human identity with its accounts, credentials and owner. Each AI agent is shown with its sponsor and its delegation chain, and an orphaned agent or an over-broad grant is raised as a risk. Where agents need credentials of their own, Enterprise PKI issues them under policy.</p>
-          <a class="link-arrow" href="ivip">Explore ConfidentIQ IVIP <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <article class="need" id="devices">
+        <div class="row">
+          <div class="row-copy">
+            <p class="card-num">04</p>
+            <h3>Give every device an identity.</h3>
+            <p class="need-problem">A plant, a store or a fleet can hold hundreds to thousands of devices, often on a link that drops. A central signer is too far away for them, and many older devices cannot enrol at all.</p>
+            <p>Micro CA is a small certificate authority placed at the site. It issues locally under a signed policy set centrally, and keeps issuing through an approved disconnection window, within quotas and validity limits. Legacy devices are reached through a protocol gateway, and issuance can be coordinated with device registration in cloud IoT services.</p>
+            <dl class="answered"><dt>Answered by</dt><dd>Micro CA</dd><dd>An Enterprise PKI root</dd></dl>
+            <a class="link-arrow" href="micro-ca">Explore Micro CA <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+          <div class="panel">
+            <table class="table" aria-label="Kinds of device and how each gets its identity">
+              <thead><tr><th scope="col">Kind of device</th><th scope="col">How it gets its identity</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Modern devices and workloads</th><td>The device creates its own key and sends a request over EST, SCEP or an HTTPS API</td></tr>
+                <tr><th scope="row">Constrained devices</th><td>The request travels over authenticated MQTT topics to the same issuing core</td></tr>
+                <tr><th scope="row">Devices on a production line</th><td>Batch enrolment by lot, serial number or ECU type, under line-specific profiles</td></tr>
+                <tr><th scope="row">Legacy devices</th><td>A protocol gateway maps the device to an identity and authenticates upstream with mutual TLS</td></tr>
+                <tr><th scope="row">Cloud-connected devices</th><td>Certificate issuance is coordinated with device registration in the cloud IoT service</td></tr>
+              </tbody>
+            </table>
+            <p class="figure-note">A gateway protects the upstream connection. It does not encrypt the hop to the legacy device or upgrade the cryptography of the device itself.</p>
+          </div>
         </div>
-        <div class="panel">
-          <h3>How agents are governed</h3>
-          <ul class="ruled">
-            <li><strong>Sponsor</strong><span>A named person answers for every agent. People appear only as owners, sponsors and approvers.</span></li>
-            <li><strong>Delegation chain</strong><span>Whose authority the agent acts under, marked unknown where there is no evidence for it</span></li>
-            <li><strong>Reach</strong><span>What the credentials of the agent are granted, or seen, to touch</span></li>
-            <li><strong>Agent risks</strong><span>Orphaned agent, no human in the chain, over-broad grant, long-lived static credential, stale agent</span></li>
-            <li><strong>Agent credentials</strong><span>Enterprise PKI issues agent and tool-access credentials under certificate policy</span></li>
-            <li><strong>Assistant interface</strong><span>Approved AI assistants can inspect inventory and prepare requests in Enterprise PKI. High-impact actions still need human approval.</span></li>
-          </ul>
-        </div>
-      </div>
+      </article>
 
-      <div class="row row--flip" id="evidence">
-        <div class="row-copy">
-          <h2>Show auditors the evidence.</h2>
-          <p>An auditor asks who owns a credential, who approved a change and what you knew on a given date. Assembled by hand from several tools, the answer arrives late and incomplete.</p>
-          <p>ConfidentIQ IVIP keeps an owner on every credential and an append-only record that can be rebuilt for any date. <a href="enterprise-pki">Enterprise PKI</a> keeps an audit trail from request to renewal, with recorded approvals and policy mapped to your CPS. Under <a href="services#managed">managed PKI</a>, our team produces the agreed evidence packages.</p>
-          <a class="link-arrow" href="ivip">Explore ConfidentIQ IVIP <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <article class="need" id="ai-agents">
+        <div class="row">
+          <div class="row-copy">
+            <p class="card-num">05</p>
+            <h3>Govern non-human and AI agent identities.</h3>
+            <p class="need-problem">Service accounts, workloads, pipelines and AI agents hold credentials created by many teams in many tools. An agent acts on behalf of someone, and often nobody can say who.</p>
+            <p>ConfidentIQ IVIP lists every non-human identity with its accounts, credentials and owner. Each AI agent is shown with its sponsor and its delegation chain, and an orphaned agent or an over-broad grant is raised as a risk. Where agents need credentials of their own, Enterprise PKI issues them under policy.</p>
+            <dl class="answered"><dt>Answered by</dt><dd>ConfidentIQ IVIP</dd><dd>Enterprise PKI</dd></dl>
+            <a class="link-arrow" href="ivip">Explore ConfidentIQ IVIP <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+          <div class="panel">
+            <h4>How agents are governed</h4>
+            <ul class="ruled">
+              <li><strong>Sponsor</strong><span>A named person answers for every agent. People appear only as owners, sponsors and approvers.</span></li>
+              <li><strong>Delegation chain</strong><span>Whose authority the agent acts under, marked unknown where there is no evidence for it</span></li>
+              <li><strong>Reach</strong><span>What the credentials of the agent are granted, or seen, to touch</span></li>
+              <li><strong>Agent risks</strong><span>Orphaned agent, no human in the chain, over-broad grant, long-lived static credential, stale agent</span></li>
+              <li><strong>Agent credentials</strong><span>Enterprise PKI issues agent and tool-access credentials under certificate policy</span></li>
+              <li><strong>Assistant interface</strong><span>Approved AI assistants can inspect inventory and prepare requests in Enterprise PKI. High-impact actions still need human approval.</span></li>
+            </ul>
+          </div>
         </div>
-        <div class="panel">
-          <table class="table" aria-label="Audit questions and where each answer is kept">
-            <thead><tr><th scope="col">The auditor asks</th><th scope="col">Where the answer is kept</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Who owns this credential?</th><td>ConfidentIQ IVIP links each credential to an owner, with a confidence, and the owner confirms it</td></tr>
-              <tr><th scope="row">What did you know on that date?</th><td>The IVIP record is append-only and can be rebuilt for any date</td></tr>
-              <tr><th scope="row">Who approved this change?</th><td>IVIP writes an evidence record for each action. Enterprise PKI records every approval against the policy version.</td></tr>
-              <tr><th scope="row">Which requirements apply?</th><td>You select the compliance profiles. The evidence view and the required fields follow.</td></tr>
-              <tr><th scope="row">Does practice match the CPS?</th><td>Enterprise PKI maps templates and policy to the CPS and shows what is supported, missing or inconsistent</td></tr>
-              <tr><th scope="row">What did the operator do?</th><td>Managed PKI delivers agreed evidence packages and operational reports</td></tr>
-            </tbody>
-          </table>
-          <p class="figure-note">Evidence records are immutable and can be exported.</p>
+      </article>
+
+      <article class="need" id="evidence">
+        <div class="row">
+          <div class="row-copy">
+            <p class="card-num">06</p>
+            <h3>Show auditors the evidence.</h3>
+            <p class="need-problem">An auditor asks who owns a credential, who approved a change and what you knew on a given date. Assembled by hand from several tools, the answer arrives late and incomplete.</p>
+            <p>ConfidentIQ IVIP keeps an owner on every credential and an append-only record that can be rebuilt for any date. <a href="enterprise-pki">Enterprise PKI</a> keeps an audit trail from request to renewal, with recorded approvals and policy mapped to your CPS. Under <a href="services#managed">managed PKI</a>, our team produces the agreed evidence packages.</p>
+            <dl class="answered"><dt>Answered by</dt><dd>ConfidentIQ IVIP</dd><dd>Enterprise PKI</dd><dd>Managed PKI</dd></dl>
+            <a class="link-arrow" href="ivip">Explore ConfidentIQ IVIP <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+          <div class="panel">
+            <table class="table" aria-label="Audit questions and where each answer is kept">
+              <thead><tr><th scope="col">The auditor asks</th><th scope="col">Where the answer is kept</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Who owns this credential?</th><td>ConfidentIQ IVIP links each credential to an owner, with a confidence, and the owner confirms it</td></tr>
+                <tr><th scope="row">What did you know on that date?</th><td>The IVIP record is append-only and can be rebuilt for any date</td></tr>
+                <tr><th scope="row">Who approved this change?</th><td>IVIP writes an evidence record for each action. Enterprise PKI records every approval against the policy version.</td></tr>
+                <tr><th scope="row">Which requirements apply?</th><td>You select the compliance profiles. The evidence view and the required fields follow.</td></tr>
+                <tr><th scope="row">Does practice match the CPS?</th><td>Enterprise PKI maps templates and policy to the CPS and shows what is supported, missing or inconsistent</td></tr>
+                <tr><th scope="row">What did the operator do?</th><td>Managed PKI delivers agreed evidence packages and operational reports</td></tr>
+              </tbody>
+            </table>
+            <p class="figure-note">Evidence records are immutable and can be exported.</p>
+          </div>
         </div>
-      </div>
+      </article>
 
     </div>
   </section>
 
   <section class="section section--tint" id="industries" aria-labelledby="industries-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="industries-h">By industry</h2>
-        <p>The same products, applied to what each industry has to issue, govern and prove.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">By industry</p>
+          <h2 id="industries-h">The same products, eight industries.</h2>
+        </div>
+        <div>
+          <p>The same products, applied to what each industry has to issue, govern and prove.</p>
+        </div>
       </div>
-      <dl class="spec">
+      <dl class="spec spec--cards">
         <div>
           <dt>Financial services and insurance</dt>
           <dd>Critical functions call for a register of certificates and an inventory of the cryptography in use, with an owner for each entry. Both are built from the systems you already run, with ownership evidence kept for audit, in <a href="ivip">ConfidentIQ IVIP</a>.</dd>
@@ -302,7 +344,7 @@
     </div>
   </section>
 
-  <section class="band" aria-labelledby="talk-h">
+  <section class="band night" aria-labelledby="talk-h">
     <div class="wrap">
       <h2 id="talk-h">Tell us which problem is yours.</h2>
       <p>Describe the need and the estate behind it. We will reply by email with the products and services that fit.</p>
@@ -315,7 +357,7 @@
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer night">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
