@@ -5,22 +5,28 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
 <title>About ConfidentIQ - an independent security company</title>
 <meta name="description" content="ConfidentIQ is an independent cybersecurity software company building identity and cryptographic security for enterprises in regulated industries.">
 <link rel="canonical" href="https://www.confidentiq.com/company">
 <meta property="og:title" content="About ConfidentIQ - an independent security company">
+<meta property="og:description" content="An independent cybersecurity software company building identity and cryptographic security for enterprises in regulated industries.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.confidentiq.com/company">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
 <link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
 <script src="theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="header-bar night">
     <a class="brand" href="./" aria-label="ConfidentIQ home">
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
       <span>ConfidentIQ</span>
@@ -67,7 +73,7 @@
       </button>
       <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
       <details class="menu">
-        <summary>Menu</summary>
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
         <nav class="menu-links" aria-label="Main, small screens">
           <p class="menu-group">Products</p>
           <a href="ivip">ConfidentIQ IVIP</a>
@@ -80,13 +86,15 @@
           <a href="solutions#devices">Device and IoT identity</a>
           <a href="solutions#ai-agents">AI agent identity</a>
           <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
           <a href="solutions">All solutions</a>
           <p class="menu-group">Services and resources</p>
           <a href="services">Professional services</a>
           <a href="resources">Resources</a>
           <p class="menu-group">Company</p>
-          <a href="company">About ConfidentIQ</a>
+          <a href="company" aria-current="page">About ConfidentIQ</a>
           <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
         </nav>
       </details>
     </div>
@@ -95,76 +103,110 @@
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>An independent security company, built for regulated industries.</h1>
-        <p class="lead">ConfidentIQ is an independent cybersecurity software company. We build for enterprises where every credential needs an accountable owner and every change needs evidence.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="contact">Contact us</a>
-          <a class="btn btn-secondary" href="#commitments">What we commit to</a>
+<section class="hero night">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Company</p>
+          <h1>An independent security company, built for regulated industries.</h1>
+          <p class="lead">ConfidentIQ is an independent cybersecurity software company. We build for enterprises where every credential needs an accountable owner and every change needs evidence.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact">Contact us</a>
+            <a class="btn btn-secondary" href="#commitments">What we commit to <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <div class="hero-figure">
+          <h2>ConfidentIQ at a glance</h2>
+          <ul class="ruled">
+            <li><strong>What we build</strong><span>Identity and cryptographic security software for the enterprise</span></li>
+            <li><strong>Who it is for</strong><span>Security, PKI, platform and infrastructure teams in regulated industries</span></li>
+            <li><strong>Products</strong><span>ConfidentIQ IVIP, Enterprise PKI and Micro CA</span></li>
+            <li><strong>Services</strong><span>Post-quantum migration, PKI design, CA ceremonies and managed PKI</span></li>
+            <li><strong>Contact</strong><span><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></span></li>
+          </ul>
         </div>
       </div>
-      <div class="panel">
-        <h2>ConfidentIQ at a glance</h2>
-        <ul class="ruled">
-          <li><strong>What we build</strong><span>Identity and cryptographic security software for the enterprise</span></li>
-          <li><strong>Who it is for</strong><span>Security, PKI, platform and infrastructure teams in regulated industries</span></li>
-          <li><strong>Products</strong><span>ConfidentIQ IVIP, Enterprise PKI and Micro CA</span></li>
-          <li><strong>Services</strong><span>Post-quantum migration, PKI design, CA ceremonies and managed PKI</span></li>
-          <li><strong>Contact</strong><span><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></span></li>
-        </ul>
-      </div>
     </div>
   </section>
 
-  <section class="section section--tint" aria-labelledby="work-h">
-    <div class="wrap split">
-      <div class="split-copy">
-        <h2 id="work-h">One company for the whole trust layer.</h2>
-        <p>Most enterprises buy the authority that issues identities from one supplier, the view of what already exists from another, and the people to run it from a third. The gaps between them are where certificates expire unseen and keys lose their owners.</p>
-        <p>We build the three parts to work together, and each one stands on its own.</p>
-      </div>
-      <dl class="spec">
-        <div><dt><a href="ivip">ConfidentIQ IVIP</a></dt><dd>Every machine identity and key, who owns it, what breaks if it fails, and the fix carried out through the tools you already own.</dd></div>
-        <div><dt><a href="enterprise-pki">Enterprise PKI</a></dt><dd>A certificate and attribute authority you can run air-gapped, on your own machines, or hosted.</dd></div>
-        <div><dt><a href="micro-ca">Micro CA</a></dt><dd>A small certificate authority at the plant, the store or the fleet, governed from the centre.</dd></div>
-        <div><dt><a href="services">Services</a></dt><dd>An experienced PKI team for design, ceremonies, post-quantum migration and managed operations.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section" id="commitments" aria-labelledby="commit-h">
+  <section class="section" aria-labelledby="work-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="commit-h">Built to be trusted by the teams that trust nothing.</h2>
-        <p>Security teams are right to be careful about who they let near their keys. Three commitments shape everything we build.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">What we build</p>
+          <h2 id="work-h">One company for the whole trust layer.</h2>
+        </div>
+        <div>
+          <p>Most enterprises buy the authority that issues identities from one supplier, the view of what already exists from another, and the people to run it from a third. The gaps between them are where certificates expire unseen and keys lose their owners.</p>
+          <p>We build the three parts to work together, and each one stands on its own.</p>
+        </div>
       </div>
-      <dl class="spec">
-        <div><dt>Your keys stay where you decide.</dt><dd>ConfidentIQ IVIP holds facts about keys, never keys. In Enterprise PKI and Micro CA, signing keys stay inside the key provider you approve, and a root can stay offline in a room you control.</dd></div>
-        <div><dt>You choose where it runs.</dt><dd>Air-gapped, on your own machines, in your region, or hosted and operated by us. The trust model does not change with the place it runs.</dd></div>
-        <div><dt>Every change leaves evidence.</dt><dd>Requests, approvals, policy versions and fixes are recorded so that an auditor can follow each one. Fixes go through the system that owns the asset, so your existing controls and audit trails stay intact.</dd></div>
-      </dl>
+      <div class="cards cards--4">
+        <a class="card" href="ivip">
+          <span class="card-kicker">Product</span>
+          <h3>ConfidentIQ IVIP</h3>
+          <p>Every machine identity and key, who owns it, what breaks if it fails, and the fix carried out through the tools you already own.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="enterprise-pki">
+          <span class="card-kicker">Product</span>
+          <h3>Enterprise PKI</h3>
+          <p>A certificate and attribute authority you can run air-gapped, on your own machines, or hosted.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="micro-ca">
+          <span class="card-kicker">Product</span>
+          <h3>Micro CA</h3>
+          <p>A small certificate authority at the plant, the store or the fleet, governed from the centre.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+        <a class="card" href="services">
+          <span class="card-kicker">Services</span>
+          <h3>Services</h3>
+          <p>An experienced PKI team for design, ceremonies, post-quantum migration and managed operations.</p>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section class="section section--tint" id="contact" aria-labelledby="contact-h">
+  <section class="section section--night night" id="commitments" aria-labelledby="commit-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">What we commit to</p>
+          <h2 id="commit-h">Built to be trusted by the teams that trust nothing.</h2>
+        </div>
+        <div>
+          <p>Security teams are right to be careful about who they let near their keys. Three commitments shape everything we build.</p>
+        </div>
+      </div>
+      <ol class="cards">
+        <li class="card"><p class="card-num">01</p><h3>Your keys stay where you decide.</h3><p>ConfidentIQ IVIP holds facts about keys, never keys. In Enterprise PKI and Micro CA, signing keys stay inside the key provider you approve, and a root can stay offline in a room you control.</p></li>
+        <li class="card"><p class="card-num">02</p><h3>You choose where it runs.</h3><p>Air-gapped, on your own machines, in your region, or hosted and operated by us. The trust model does not change with the place it runs.</p></li>
+        <li class="card"><p class="card-num">03</p><h3>Every change leaves evidence.</h3><p>Requests, approvals, policy versions and fixes are recorded so that an auditor can follow each one. Fixes go through the system that owns the asset, so your existing controls and audit trails stay intact.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
     <div class="wrap split">
       <div class="split-copy">
+        <p class="eyebrow">Contact</p>
         <h2 id="contact-h">Contact us</h2>
         <p>For product enquiries, partnerships and press. Tell us what you run today and where it needs to go, and the team that builds the products will reply by email.</p>
-        <p><a class="link-arrow" href="contact">Send an enquiry <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
       </div>
-      <ul class="ruled">
-        <li><strong>Email</strong><span><a href="mailto:hello@confidentiq.com">hello@confidentiq.com</a></span></li>
-        <li><strong>Enquiry form</strong><span><a href="contact">Talk to us</a></span></li>
-        <li><strong>White papers</strong><span><a href="resources">Request a copy from the resources page</a></span></li>
+      <ul class="links">
+        <li><a href="contact"><strong>Enquiry form</strong><span>Talk to us</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="mailto:hello@confidentiq.com"><strong>Email</strong><span>hello@confidentiq.com</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="resources"><strong>White papers</strong><span>Request a copy from the resources page</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
       </ul>
     </div>
   </section>
+
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer night">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">

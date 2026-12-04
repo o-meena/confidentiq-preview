@@ -5,22 +5,28 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
 <title>Resources - white papers, guides and glossary - ConfidentIQ</title>
 <meta name="description" content="ConfidentIQ white papers on Enterprise PKI and Micro CA, guides to deployment and post-quantum migration, the standards we follow and a glossary.">
 <link rel="canonical" href="https://www.confidentiq.com/resources">
 <meta property="og:title" content="Resources - white papers, guides and glossary - ConfidentIQ">
+<meta property="og:description" content="White papers on Enterprise PKI and Micro CA, guides to deployment and post-quantum migration, the standards we follow and a glossary.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.confidentiq.com/resources">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
 <link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
 <script src="theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="header-bar night">
     <a class="brand" href="./" aria-label="ConfidentIQ home">
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
       <span>ConfidentIQ</span>
@@ -67,7 +73,7 @@
       </button>
       <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
       <details class="menu">
-        <summary>Menu</summary>
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
         <nav class="menu-links" aria-label="Main, small screens">
           <p class="menu-group">Products</p>
           <a href="ivip">ConfidentIQ IVIP</a>
@@ -80,13 +86,15 @@
           <a href="solutions#devices">Device and IoT identity</a>
           <a href="solutions#ai-agents">AI agent identity</a>
           <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
           <a href="solutions">All solutions</a>
           <p class="menu-group">Services and resources</p>
           <a href="services">Professional services</a>
-          <a href="resources">Resources</a>
+          <a href="resources" aria-current="page">Resources</a>
           <p class="menu-group">Company</p>
           <a href="company">About ConfidentIQ</a>
           <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
         </nav>
       </details>
     </div>
@@ -95,76 +103,101 @@
 
 <main id="main">
 
-  <section class="hero">
+<section class="hero hero--plain night">
     <div class="wrap">
       <div class="hero-copy">
+        <p class="eyebrow">Resources</p>
         <h1>Resources</h1>
         <p class="lead">White papers, practical guides, the standards our products follow and the words we use, in one place.</p>
       </div>
+      <nav class="cards cards--4 hero-jump" aria-label="On this page">
+        <a class="card" href="#white-papers"><h2>White papers</h2><p>Reference architectures, sent by email</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="#guides"><h2>Guides</h2><p>The parts of this site people return to</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="#standards"><h2>Standards</h2><p>The public specifications we follow</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="#glossary"><h2>Glossary</h2><p>The terms we use, as we mean them</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      </nav>
     </div>
   </section>
 
-  <section class="section section--flush" id="white-papers" aria-labelledby="wp-h">
+  <section class="section" id="white-papers" aria-labelledby="wp-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="wp-h">White papers</h2>
-        <p>Reference architectures written for security architects and PKI leads. Ask for a copy and we will send it by email.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">White papers</p>
+          <h2 id="wp-h">Reference architectures, on request.</h2>
+        </div>
+        <div>
+          <p>Written for security architects and PKI leads. Ask for a copy and we will send it by email.</p>
+        </div>
       </div>
-      <div class="index">
-        <a class="index-row" href="contact">
+      <div class="cards cards--2">
+        <a class="card card--paper" href="contact">
+          <span class="card-kicker">White paper</span>
           <h3>Enterprise PKI</h3>
           <p>A policy-driven certificate and attribute authority platform: deployment patterns, enrolment, key custody, revocation, attribute certificates, post-quantum readiness and managed PKI.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="link-arrow">Ask for a copy <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="contact">
+        <a class="card card--paper" href="contact">
+          <span class="card-kicker">White paper</span>
           <h3>Micro CA and edge CA</h3>
           <p>Distributed certificate trust for IoT, OT, connected vehicles, branches and edge workloads: local issuance, central governance, hierarchy options and legacy device protection.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="link-arrow">Ask for a copy <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
       </div>
     </div>
   </section>
 
   <section class="section section--tint" id="guides" aria-labelledby="guides-h">
-    <div class="wrap split">
-      <div class="split-copy">
-        <h2 id="guides-h">Guides on this site</h2>
-        <p>The parts of our product pages that people return to when they plan.</p>
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Guides</p>
+          <h2 id="guides-h">Guides on this site</h2>
+        </div>
+        <div>
+          <p>The parts of our product pages that people return to when they plan.</p>
+        </div>
       </div>
-      <ul class="ruled">
-        <li><strong><a href="post-quantum#sequence">Six stages of a post-quantum migration</a></strong><span>Discover, classify, design, validate, migrate, operate</span></li>
-        <li><strong><a href="post-quantum#playbooks-h">Ten migration playbooks</a></strong><span>What changes for each kind of application</span></li>
-        <li><strong><a href="enterprise-pki#deploy">Five ways to deploy a PKI</a></strong><span>From an air-gapped root to a hosted service</span></li>
-        <li><strong><a href="micro-ca#topologies">Hierarchy options for site CAs</a></strong><span>Enterprise-rooted, locally anchored, cascading and more</span></li>
-        <li><strong><a href="services#managed">Who does what in managed PKI</a></strong><span>The responsibility table, line by line</span></li>
-        <li><strong><a href="solutions">Solutions by need and by industry</a></strong><span>Start from the problem you have</span></li>
-      </ul>
+      <div class="cards">
+        <a class="card" href="post-quantum#sequence"><h3>Six stages of a post-quantum migration</h3><p>Discover, classify, design, validate, migrate, operate</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="post-quantum#playbooks-h"><h3>Ten migration playbooks</h3><p>What changes for each kind of application</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="enterprise-pki#deploy"><h3>Five ways to deploy a PKI</h3><p>From an air-gapped root to a hosted service</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="micro-ca#topologies"><h3>Hierarchy options for site CAs</h3><p>Enterprise-rooted, locally anchored, cascading and more</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="services#managed"><h3>Who does what in managed PKI</h3><p>The responsibility table, line by line</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+        <a class="card" href="solutions"><h3>Solutions by need and by industry</h3><p>Start from the problem you have</p><span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      </div>
     </div>
   </section>
 
   <section class="section" id="standards" aria-labelledby="std-h">
     <div class="wrap split">
-      <div class="split-copy">
+      <div class="split-copy split-copy--sticky">
+        <p class="eyebrow">Standards</p>
         <h2 id="std-h">Standards and references</h2>
         <p>The public specifications our products follow. Following a standard is not a certification, and we do not present it as one.</p>
       </div>
-      <ul class="ruled">
-        <li><strong><a href="https://www.rfc-editor.org/rfc/rfc5280" rel="noopener">RFC 5280</a></strong><span>Internet X.509 PKI certificate and CRL profile</span></li>
-        <li><strong><a href="https://www.rfc-editor.org/rfc/rfc6960" rel="noopener">RFC 6960</a></strong><span>Online Certificate Status Protocol (OCSP)</span></li>
-        <li><strong><a href="https://www.rfc-editor.org/rfc/rfc7030" rel="noopener">RFC 7030</a></strong><span>Enrollment over Secure Transport (EST)</span></li>
-        <li><strong><a href="https://www.rfc-editor.org/rfc/rfc8555" rel="noopener">RFC 8555</a></strong><span>Automatic Certificate Management Environment (ACME)</span></li>
-        <li><strong><a href="https://www.rfc-editor.org/rfc/rfc8894" rel="noopener">RFC 8894</a></strong><span>Simple Certificate Enrolment Protocol (SCEP)</span></li>
-        <li><strong><a href="https://www.rfc-editor.org/rfc/rfc5755" rel="noopener">RFC 5755</a></strong><span>Internet attribute certificate profile for authorisation</span></li>
-        <li><strong><a href="https://csrc.nist.gov/projects/post-quantum-cryptography" rel="noopener">NIST FIPS 203, 204, 205</a></strong><span>The finalised post-quantum algorithms: ML-KEM, ML-DSA and SLH-DSA</span></li>
+      <ul class="links links--ext">
+        <li><a href="https://www.rfc-editor.org/rfc/rfc5280" rel="noopener"><strong>RFC 5280</strong><span>Internet X.509 PKI certificate and CRL profile</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="https://www.rfc-editor.org/rfc/rfc6960" rel="noopener"><strong>RFC 6960</strong><span>Online Certificate Status Protocol (OCSP)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="https://www.rfc-editor.org/rfc/rfc7030" rel="noopener"><strong>RFC 7030</strong><span>Enrollment over Secure Transport (EST)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="https://www.rfc-editor.org/rfc/rfc8555" rel="noopener"><strong>RFC 8555</strong><span>Automatic Certificate Management Environment (ACME)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="https://www.rfc-editor.org/rfc/rfc8894" rel="noopener"><strong>RFC 8894</strong><span>Simple Certificate Enrolment Protocol (SCEP)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="https://www.rfc-editor.org/rfc/rfc5755" rel="noopener"><strong>RFC 5755</strong><span>Internet attribute certificate profile for authorisation</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+        <li><a href="https://csrc.nist.gov/projects/post-quantum-cryptography" rel="noopener"><strong>NIST FIPS 203, 204, 205</strong><span>The finalised post-quantum algorithms: ML-KEM, ML-DSA and SLH-DSA</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
       </ul>
     </div>
   </section>
 
   <section class="section section--tint" id="glossary" aria-labelledby="gl-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="gl-h">Glossary</h2>
-        <p>The terms we use across the site, as we mean them.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Glossary</p>
+          <h2 id="gl-h">The words we use, as we mean them.</h2>
+        </div>
+        <div>
+          <p>The terms that appear across the site.</p>
+        </div>
       </div>
       <dl class="spec">
         <div><dt>Non-human identity</dt><dd>A service account, workload, device, bot, pipeline or AI agent. Anything that authenticates and is not a person.</dd></div>
@@ -184,7 +217,7 @@
     </div>
   </section>
 
-  <section class="band" aria-labelledby="talk-h">
+  <section class="band night" aria-labelledby="talk-h">
     <div class="wrap">
       <h2 id="talk-h">Looking for something that is not here?</h2>
       <p>Tell us what you need and we will send it, or point you to the person who knows.</p>
@@ -194,9 +227,10 @@
       </div>
     </div>
   </section>
+
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer night">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">

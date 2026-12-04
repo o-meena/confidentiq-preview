@@ -5,6 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0C1524">
 <title>ConfidentIQ - Identity intelligence, Enterprise PKI and Micro CA</title>
 <meta name="description" content="ConfidentIQ builds the trust layer for regulated enterprises: ConfidentIQ IVIP for machine identities and cryptography, Enterprise PKI, Micro CA for sites and fleets, post-quantum migration and PKI professional services.">
 <link rel="canonical" href="https://www.confidentiq.com/">
@@ -16,14 +17,16 @@
 <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="layout.css">
 <link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="content.css">
 <script src="theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="wrap header-row">
+  <div class="header-bar night">
     <a class="brand" href="./" aria-label="ConfidentIQ home">
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.9 7.2V6.1a3 3 0 0 0-3-3H6.1a3 3 0 0 0-3 3v8.8a3 3 0 0 0 3 3h8.8a3 3 0 0 0 3-3v-1.1" fill="none" stroke="currentColor" stroke-width="3.2"/><rect class="mark-dot" x="16.3" y="8.9" width="3.2" height="3.2"/><rect class="mark-dot" x="19.3" y="19.3" width="3.2" height="3.2"/></svg>
       <span>ConfidentIQ</span>
@@ -70,7 +73,7 @@
       </button>
       <a class="btn btn-primary btn-sm" href="contact">Talk to us</a>
       <details class="menu">
-        <summary>Menu</summary>
+        <summary><svg class="menu-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5.5h12"/><path d="M2 10.5h12"/></svg><span>Menu</span></summary>
         <nav class="menu-links" aria-label="Main, small screens">
           <p class="menu-group">Products</p>
           <a href="ivip">ConfidentIQ IVIP</a>
@@ -83,6 +86,7 @@
           <a href="solutions#devices">Device and IoT identity</a>
           <a href="solutions#ai-agents">AI agent identity</a>
           <a href="solutions#evidence">Audit evidence</a>
+          <a href="solutions#industries">By industry</a>
           <a href="solutions">All solutions</a>
           <p class="menu-group">Services and resources</p>
           <a href="services">Professional services</a>
@@ -90,6 +94,7 @@
           <p class="menu-group">Company</p>
           <a href="company">About ConfidentIQ</a>
           <a href="contact">Contact us</a>
+          <a href="privacy">Privacy notice</a>
         </nav>
       </details>
     </div>
@@ -98,117 +103,189 @@
 
 <main id="main">
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Every machine identity, issued and accounted for.</h1>
-        <p class="lead">ConfidentIQ builds the trust layer for regulated enterprises: visibility and intelligence across every machine identity you already have, a certificate authority you run wherever your rules require, a small CA for every site, and a staged path to post-quantum cryptography.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="contact">Talk to us</a>
-          <a class="btn btn-secondary" href="#offerings">See the products <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+<section class="hero hero--home night">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">The trust layer for regulated enterprises</p>
+          <h1>Every machine identity, issued and accounted for.</h1>
+          <p class="lead">One company for the whole trust layer: the authority that issues identities, the picture of every identity you already have, a staged path to post-quantum cryptography, and the people to run it.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="contact">Talk to us</a>
+            <a class="btn btn-secondary" href="#offerings">See the products <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
         </div>
+        <figure class="hero-figure">
+          <svg class="dg dg--draw" viewBox="0 0 520 446" role="img" aria-labelledby="hero-dg-title hero-dg-desc">
+            <title id="hero-dg-title">A chain of trust from an offline root to every device</title>
+            <desc id="hero-dg-desc">An offline root CA signs two issuing CAs. One issues to servers, workloads and users. The other delegates to Micro CAs at a plant and a store, which issue to local devices. ConfidentIQ IVIP sees, ranks and fixes every identity across all of them.</desc>
+            <rect class="dg-fence" x="170" y="6" width="180" height="84" rx="16"/>
+            <rect class="dg-box" x="190" y="20" width="140" height="56" rx="10"/>
+            <text x="260" y="44">Root CA</text>
+            <text class="dg-sub" x="260" y="62">kept offline</text>
+
+            <path class="dg-line" pathLength="1" d="M260 76v34M120 110h280M120 110v26M400 110v26"/>
+
+            <rect class="dg-box" x="50" y="136" width="140" height="52" rx="10"/>
+            <text x="120" y="158">Issuing CA</text>
+            <text class="dg-sub" x="120" y="175">data centre or cloud</text>
+            <rect class="dg-box" x="330" y="136" width="140" height="52" rx="10"/>
+            <text x="400" y="158">Issuing CA</text>
+            <text class="dg-sub" x="400" y="175">region</text>
+
+            <path class="dg-line" pathLength="1" d="M120 188v124M400 188v22M340 210h120M340 210v22M460 210v22"/>
+
+            <rect class="dg-box" x="290" y="232" width="100" height="46" rx="10"/>
+            <text x="340" y="252">Micro CA</text>
+            <text class="dg-sub" x="340" y="268">plant</text>
+            <rect class="dg-box" x="410" y="232" width="100" height="46" rx="10"/>
+            <text x="460" y="252">Micro CA</text>
+            <text class="dg-sub" x="460" y="268">store</text>
+            <path class="dg-line" pathLength="1" d="M340 278v34M460 278v34"/>
+
+            <rect class="dg-accent-box" x="8" y="300" width="504" height="138" rx="16"/>
+            <g class="dg-leaf">
+              <rect x="69" y="318" width="14" height="14" rx="3"/><rect x="91" y="318" width="14" height="14" rx="3"/><rect x="113" y="318" width="14" height="14" rx="3"/><rect x="135" y="318" width="14" height="14" rx="3"/><rect x="157" y="318" width="14" height="14" rx="3"/>
+              <rect x="311" y="318" width="14" height="14" rx="3"/><rect x="333" y="318" width="14" height="14" rx="3"/><rect x="355" y="318" width="14" height="14" rx="3"/>
+              <rect x="431" y="318" width="14" height="14" rx="3"/><rect x="453" y="318" width="14" height="14" rx="3"/><rect x="475" y="318" width="14" height="14" rx="3"/>
+            </g>
+            <g class="dg-late">
+              <text class="dg-sub" x="120" y="354">servers, workloads, users</text>
+              <text class="dg-sub" x="340" y="354">plant devices</text>
+              <text class="dg-sub" x="460" y="354">store devices</text>
+              <path class="dg-dash" d="M28 374h464"/>
+              <text class="dg-accent-text" x="260" y="402">ConfidentIQ IVIP</text>
+              <text class="dg-sub" x="260" y="421">every identity seen, owned, ranked and fixed</text>
+            </g>
+          </svg>
+        </figure>
       </div>
-      <figure class="panel">
-        <svg class="dg dg--draw" viewBox="48 0 464 404" role="img" aria-labelledby="hero-dg-title hero-dg-desc">
-          <title id="hero-dg-title">A chain of trust from an offline root to every device</title>
-          <desc id="hero-dg-desc">An offline root CA signs two issuing CAs. One issues to servers, workloads and users. The other delegates to Micro CAs at a plant and a store, which issue to local devices. ConfidentIQ IVIP sees, ranks and fixes every identity across all of them.</desc>
-          <rect class="dg-fence" x="166" y="6" width="188" height="84" rx="10"/>
-          <rect class="dg-box" x="190" y="20" width="140" height="56" rx="6"/>
-          <text x="260" y="44">Root CA</text>
-          <text class="dg-sub" x="260" y="62">kept offline</text>
-
-          <path class="dg-line" pathLength="1" d="M260 76v30M130 106h260M130 106v24M390 106v24"/>
-
-          <rect class="dg-box" x="60" y="130" width="140" height="52" rx="6"/>
-          <text x="130" y="152">Issuing CA</text>
-          <text class="dg-sub" x="130" y="169">data centre or cloud</text>
-          <rect class="dg-box" x="320" y="130" width="140" height="52" rx="6"/>
-          <text x="390" y="152">Issuing CA</text>
-          <text class="dg-sub" x="390" y="169">region</text>
-
-          <path class="dg-line" pathLength="1" d="M130 182v104M390 182v24M330 206h120M330 206v20M450 206v20"/>
-
-          <rect class="dg-box" x="280" y="226" width="100" height="44" rx="6"/>
-          <text x="330" y="246">Micro CA</text>
-          <text class="dg-sub" x="330" y="261">plant</text>
-          <rect class="dg-box" x="400" y="226" width="100" height="44" rx="6"/>
-          <text x="450" y="246">Micro CA</text>
-          <text class="dg-sub" x="450" y="261">store</text>
-          <path class="dg-line" pathLength="1" d="M330 270v16M450 270v16"/>
-
-          <g class="dg-leaf">
-            <rect x="79" y="292" width="14" height="14"/><rect x="101" y="292" width="14" height="14"/><rect x="123" y="292" width="14" height="14"/><rect x="145" y="292" width="14" height="14"/><rect x="167" y="292" width="14" height="14"/>
-            <rect x="301" y="292" width="14" height="14"/><rect x="323" y="292" width="14" height="14"/><rect x="345" y="292" width="14" height="14"/>
-            <rect x="421" y="292" width="14" height="14"/><rect x="443" y="292" width="14" height="14"/><rect x="465" y="292" width="14" height="14"/>
-          </g>
-          <text class="dg-sub" x="130" y="326">servers, workloads, users</text>
-          <text class="dg-sub" x="330" y="326">plant devices</text>
-          <text class="dg-sub" x="450" y="326">store devices</text>
-
-          <path class="dg-accent-line" pathLength="1" d="M60 356v-10h440v10"/>
-          <text class="dg-accent-text" x="280" y="378">ConfidentIQ IVIP</text>
-          <text class="dg-sub" x="280" y="396">every identity seen, owned, ranked and fixed</text>
-        </svg>
-      </figure>
+      <ul class="strip-row" aria-label="Open standards the products follow">
+        <li><strong>Built on open standards</strong></li>
+        <li>ACME (RFC 8555)</li>
+        <li>EST (RFC 7030)</li>
+        <li>SCEP (RFC 8894)</li>
+        <li>OCSP (RFC 6960)</li>
+        <li>X.509 (RFC 5280)</li>
+        <li>Attribute certificates (RFC 5755)</li>
+      </ul>
     </div>
   </section>
-
-  <div class="strip">
-    <ul class="wrap strip-row" aria-label="Open standards the products follow">
-      <li><strong>Built on open standards</strong></li>
-      <li>ACME (RFC 8555)</li>
-      <li>EST (RFC 7030)</li>
-      <li>SCEP (RFC 8894)</li>
-      <li>OCSP (RFC 6960)</li>
-      <li>X.509 (RFC 5280)</li>
-      <li>Attribute certificates (RFC 5755)</li>
-    </ul>
-  </div>
 
   <section class="section" aria-labelledby="offerings">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="offerings">Products and services</h2>
-        <p>Three products and two services. Take one, or run them together as a single trust layer.</p>
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Products and services</p>
+          <h2 id="offerings">Three products, two services, one trust layer.</h2>
+        </div>
+        <div>
+          <p>Take one, or run them together as a single trust layer.</p>
+        </div>
       </div>
-      <div class="index">
-        <a class="index-row" href="ivip">
+      <div class="bento">
+        <a class="card bento-wide" href="ivip">
+          <span class="bento-stage"><svg class="dg bento-art" viewBox="0 0 306 78" aria-hidden="true">
+            <g class="dg-todo">
+              <rect x="2" y="8" width="14" height="14" rx="3"/><rect x="26" y="8" width="14" height="14" rx="3"/><rect x="50" y="8" width="14" height="14" rx="3"/><rect x="74" y="8" width="14" height="14" rx="3"/><rect x="194" y="8" width="14" height="14" rx="3"/><rect x="218" y="8" width="14" height="14" rx="3"/><rect x="242" y="8" width="14" height="14" rx="3"/><rect x="266" y="8" width="14" height="14" rx="3"/><rect x="290" y="8" width="14" height="14" rx="3"/>
+              <rect x="2" y="32" width="14" height="14" rx="3"/><rect x="26" y="32" width="14" height="14" rx="3"/><rect x="50" y="32" width="14" height="14" rx="3"/><rect x="74" y="32" width="14" height="14" rx="3"/><rect x="194" y="32" width="14" height="14" rx="3"/><rect x="218" y="32" width="14" height="14" rx="3"/><rect x="242" y="32" width="14" height="14" rx="3"/><rect x="266" y="32" width="14" height="14" rx="3"/><rect x="290" y="32" width="14" height="14" rx="3"/>
+              <rect x="2" y="56" width="14" height="14" rx="3"/><rect x="26" y="56" width="14" height="14" rx="3"/><rect x="50" y="56" width="14" height="14" rx="3"/><rect x="74" y="56" width="14" height="14" rx="3"/><rect x="194" y="56" width="14" height="14" rx="3"/><rect x="218" y="56" width="14" height="14" rx="3"/><rect x="242" y="56" width="14" height="14" rx="3"/><rect x="266" y="56" width="14" height="14" rx="3"/><rect x="290" y="56" width="14" height="14" rx="3"/>
+            </g>
+            <rect class="dg-accent-box" x="93" y="3" width="96" height="72" rx="10"/>
+            <g class="dg-leaf">
+              <rect x="98" y="8" width="14" height="14" rx="3"/><rect x="122" y="8" width="14" height="14" rx="3"/><rect x="146" y="8" width="14" height="14" rx="3"/><rect x="170" y="8" width="14" height="14" rx="3"/>
+              <rect x="98" y="32" width="14" height="14" rx="3"/><rect x="122" y="32" width="14" height="14" rx="3"/><rect x="146" y="32" width="14" height="14" rx="3"/><rect x="170" y="32" width="14" height="14" rx="3"/>
+              <rect x="98" y="56" width="14" height="14" rx="3"/><rect x="122" y="56" width="14" height="14" rx="3"/><rect x="146" y="56" width="14" height="14" rx="3"/><rect x="170" y="56" width="14" height="14" rx="3"/>
+            </g>
+          </svg></span>
+          <span class="card-kicker">Product</span>
           <h3>ConfidentIQ IVIP</h3>
           <p>Identity visibility and intelligence for machines and cryptography: every identity and key, who owns it, what breaks if it fails, and the fix carried out through the tools you already run.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="enterprise-pki">
+        <a class="card bento-wide" href="enterprise-pki">
+          <span class="bento-stage"><svg class="dg bento-art" viewBox="0 0 304 84" aria-hidden="true">
+            <rect class="dg-fence" x="112" y="-6" width="80" height="34" rx="10"/>
+            <rect class="dg-box" x="122" y="2" width="60" height="18" rx="6"/>
+            <path class="dg-line" d="M152 20v14M62 34h180M62 34v12M242 34v12"/>
+            <rect class="dg-box" x="22" y="46" width="80" height="18" rx="6"/>
+            <rect class="dg-box" x="202" y="46" width="80" height="18" rx="6"/>
+            <g class="dg-leaf">
+              <rect x="33" y="72" width="10" height="10" rx="2"/><rect x="49" y="72" width="10" height="10" rx="2"/><rect x="65" y="72" width="10" height="10" rx="2"/><rect x="81" y="72" width="10" height="10" rx="2"/>
+              <rect x="213" y="72" width="10" height="10" rx="2"/><rect x="229" y="72" width="10" height="10" rx="2"/><rect x="245" y="72" width="10" height="10" rx="2"/><rect x="261" y="72" width="10" height="10" rx="2"/>
+            </g>
+          </svg></span>
+          <span class="card-kicker">Product</span>
           <h3>Enterprise PKI</h3>
           <p>A certificate and attribute authority platform. Offline root, online issuing CAs and policy-controlled enrolment, hosted by you, by us, or fully air-gapped.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="micro-ca">
+        <a class="card" href="micro-ca">
+          <span class="bento-stage"><svg class="dg bento-art" viewBox="0 0 240 84" aria-hidden="true">
+            <rect class="dg-box" x="2" y="2" width="236" height="18" rx="6"/>
+            <path class="dg-dash" d="M40 20v20M120 20v20M200 20v20"/>
+            <rect class="dg-box" x="10" y="40" width="60" height="18" rx="6"/>
+            <rect class="dg-box" x="90" y="40" width="60" height="18" rx="6"/>
+            <rect class="dg-box" x="170" y="40" width="60" height="18" rx="6"/>
+            <g class="dg-leaf">
+              <rect x="19" y="68" width="10" height="10" rx="2"/><rect x="35" y="68" width="10" height="10" rx="2"/><rect x="51" y="68" width="10" height="10" rx="2"/>
+              <rect x="99" y="68" width="10" height="10" rx="2"/><rect x="115" y="68" width="10" height="10" rx="2"/><rect x="131" y="68" width="10" height="10" rx="2"/>
+              <rect x="179" y="68" width="10" height="10" rx="2"/><rect x="195" y="68" width="10" height="10" rx="2"/><rect x="211" y="68" width="10" height="10" rx="2"/>
+            </g>
+          </svg></span>
+          <span class="card-kicker">Product</span>
           <h3>Micro CA</h3>
           <p>A small certificate authority at the plant, the store or the fleet, issuing locally under a policy set centrally.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="post-quantum">
+        <a class="card" href="post-quantum">
+          <span class="bento-stage"><svg class="dg bento-art" viewBox="0 0 240 84" aria-hidden="true">
+            <g class="dg-leaf">
+              <rect x="2" y="6" width="14" height="14" rx="3"/><rect x="47" y="6" width="14" height="14" rx="3"/><rect x="92" y="6" width="14" height="14" rx="3"/><rect x="137" y="6" width="14" height="14" rx="3"/><rect x="182" y="6" width="14" height="14" rx="3"/>
+              <rect x="2" y="36" width="14" height="14" rx="3"/><rect x="47" y="36" width="14" height="14" rx="3"/><rect x="92" y="36" width="14" height="14" rx="3"/>
+              <rect x="2" y="66" width="14" height="14" rx="3"/>
+            </g>
+            <g class="dg-todo">
+              <rect x="224" y="6" width="14" height="14" rx="3"/>
+              <rect x="137" y="36" width="14" height="14" rx="3"/><rect x="182" y="36" width="14" height="14" rx="3"/><rect x="224" y="36" width="14" height="14" rx="3"/>
+              <rect x="47" y="66" width="14" height="14" rx="3"/><rect x="92" y="66" width="14" height="14" rx="3"/><rect x="137" y="66" width="14" height="14" rx="3"/><rect x="182" y="66" width="14" height="14" rx="3"/><rect x="224" y="66" width="14" height="14" rx="3"/>
+            </g>
+          </svg></span>
+          <span class="card-kicker">Service</span>
           <h3>Post-quantum cryptography</h3>
           <p>Inventory your cryptography, rank the risk and move every system to quantum-safe algorithms in stages.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
-        <a class="index-row" href="services">
+        <a class="card" href="services">
+          <span class="bento-stage"><svg class="dg bento-art" viewBox="0 0 240 84" aria-hidden="true">
+            <path class="dg-line" d="M9 43h222"/>
+            <g class="dg-leaf">
+              <rect x="2" y="36" width="14" height="14" rx="3"/><rect x="58" y="36" width="14" height="14" rx="3"/><rect x="113" y="36" width="14" height="14" rx="3"/>
+            </g>
+            <rect class="dg-box" x="168" y="36" width="14" height="14" rx="3"/><rect class="dg-box" x="224" y="36" width="14" height="14" rx="3"/>
+            <rect class="dg-fence" x="46" y="18" width="93" height="50" rx="10"/>
+          </svg></span>
+          <span class="card-kicker">Service</span>
           <h3>Professional services</h3>
           <p>PKI design, key ceremonies, migration and managed PKI operations, delivered by an experienced PKI team.</p>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <span class="card-go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
         </a>
       </div>
     </div>
   </section>
 
-  <section class="section section--flush">
+  <section class="section section--night night" aria-labelledby="ivip-h">
     <div class="wrap">
-
       <div class="row">
         <div class="row-copy">
-          <h2>See, rank and fix every machine identity.</h2>
-          <p>ConfidentIQ IVIP is the layer above the systems that issue, authenticate and store. It reads them all into one map: every certificate, key, service account and AI agent, the application it serves, who answers for it and what breaks if it fails.</p>
-          <p>It ranks what matters, drafts the fix, gets a human yes and hands the change to the tool that owns it, then checks that it worked. It holds facts about keys, never keys, and never sits in the login or issuance path.</p>
+          <p class="eyebrow">ConfidentIQ IVIP</p>
+          <h2 id="ivip-h">See, rank and fix every machine identity.</h2>
+          <p>ConfidentIQ IVIP is the layer above the systems that issue, authenticate and store. It reads them all into one map.</p>
+          <ul class="facts">
+            <li><strong>One map.</strong> Every certificate, key, service account and AI agent, the application it serves, who answers for it and what breaks if it fails.</li>
+            <li><strong>A fix, checked.</strong> It ranks what matters, drafts the fix, gets a human yes and hands the change to the tool that owns it, then checks that it worked.</li>
+            <li><strong>Never in the path.</strong> It holds facts about keys, never keys, and never sits in the login or issuance path.</li>
+          </ul>
           <a class="link-arrow" href="ivip">Explore ConfidentIQ IVIP <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
         <div class="panel">
@@ -226,12 +303,22 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
 
       <div class="row row--flip">
         <div class="row-copy">
+          <p class="eyebrow">Enterprise PKI</p>
           <h2>Run your certificate authority where your rules require.</h2>
-          <p>Enterprise PKI separates the trust hierarchy from the place it runs. The root can stay offline in a room you control while issuing CAs serve requests around the clock, on your machines or ours.</p>
-          <p>Certificates are issued and renewed through REST, ACME, EST and SCEP rather than tickets. Every request passes one policy pipeline, and signing keys stay inside the key provider you approve.</p>
+          <p>Enterprise PKI separates the trust hierarchy from the place it runs.</p>
+          <ul class="facts">
+            <li><strong>The root stays where you decide.</strong> It can stay offline in a room you control while issuing CAs serve requests around the clock, on your machines or ours.</li>
+            <li><strong>Protocols, not tickets.</strong> Certificates are issued and renewed through REST, ACME, EST and SCEP.</li>
+            <li><strong>One policy pipeline.</strong> Every request passes it, and signing keys stay inside the key provider you approve.</li>
+          </ul>
           <a class="link-arrow" href="enterprise-pki">Explore Enterprise PKI <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
         <div class="panel">
@@ -248,30 +335,35 @@
 
       <div class="row">
         <div class="row-copy">
+          <p class="eyebrow">Micro CA</p>
           <h2>Issue at the edge. Govern from the centre.</h2>
-          <p>Micro CA puts a small-footprint certificate authority next to the devices that need certificates: a production line, a store, a substation, a vehicle fleet. It keeps issuing when the link to head office is down, within limits you set in advance.</p>
-          <p>Policy, inventory and audit stay central. Each site holds its own key and can only issue what its signed policy allows.</p>
+          <p>Micro CA puts a small-footprint certificate authority next to the devices that need certificates: a production line, a store, a substation, a vehicle fleet.</p>
+          <ul class="facts">
+            <li><strong>Keeps issuing offline.</strong> When the link to head office is down, it carries on within limits you set in advance.</li>
+            <li><strong>Governed centrally.</strong> Policy, inventory and audit stay central.</li>
+            <li><strong>Bounded by policy.</strong> Each site holds its own key and can only issue what its signed policy allows.</li>
+          </ul>
           <a class="link-arrow" href="micro-ca">Explore Micro CA <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
         <figure class="panel">
           <svg class="dg" viewBox="28 0 424 258" role="img" aria-labelledby="mca-dg-title mca-dg-desc">
             <title id="mca-dg-title">Central governance over Micro CAs at three sites</title>
             <desc id="mca-dg-desc">A central governance service holds policy, inventory and audit. It connects over links that may drop to a Micro CA at a plant, a store and a fleet depot. Each Micro CA issues certificates to its local devices.</desc>
-            <rect class="dg-box" x="40" y="14" width="400" height="56" rx="6"/>
+            <rect class="dg-box" x="40" y="14" width="400" height="56" rx="10"/>
             <text x="240" y="38">Central governance</text>
             <text class="dg-sub" x="240" y="56">policy, inventory, audit</text>
             <path class="dg-dash" d="M100 70v52M240 70v52M380 70v52"/>
-            <rect class="dg-box" x="40" y="122" width="120" height="56" rx="6"/>
+            <rect class="dg-box" x="40" y="122" width="120" height="56" rx="10"/>
             <text x="100" y="146">Micro CA</text><text class="dg-sub" x="100" y="163">plant</text>
-            <rect class="dg-box" x="180" y="122" width="120" height="56" rx="6"/>
+            <rect class="dg-box" x="180" y="122" width="120" height="56" rx="10"/>
             <text x="240" y="146">Micro CA</text><text class="dg-sub" x="240" y="163">store</text>
-            <rect class="dg-box" x="320" y="122" width="120" height="56" rx="6"/>
+            <rect class="dg-box" x="320" y="122" width="120" height="56" rx="10"/>
             <text x="380" y="146">Micro CA</text><text class="dg-sub" x="380" y="163">fleet</text>
             <path class="dg-line" d="M100 178v24M240 178v24M380 178v24"/>
             <g class="dg-leaf">
-              <rect x="60" y="208" width="14" height="14"/><rect x="82" y="208" width="14" height="14"/><rect x="104" y="208" width="14" height="14"/><rect x="126" y="208" width="14" height="14"/>
-              <rect x="200" y="208" width="14" height="14"/><rect x="222" y="208" width="14" height="14"/><rect x="244" y="208" width="14" height="14"/><rect x="266" y="208" width="14" height="14"/>
-              <rect x="340" y="208" width="14" height="14"/><rect x="362" y="208" width="14" height="14"/><rect x="384" y="208" width="14" height="14"/><rect x="406" y="208" width="14" height="14"/>
+              <rect x="60" y="208" width="14" height="14" rx="3"/><rect x="82" y="208" width="14" height="14" rx="3"/><rect x="104" y="208" width="14" height="14" rx="3"/><rect x="126" y="208" width="14" height="14" rx="3"/>
+              <rect x="200" y="208" width="14" height="14" rx="3"/><rect x="222" y="208" width="14" height="14" rx="3"/><rect x="244" y="208" width="14" height="14" rx="3"/><rect x="266" y="208" width="14" height="14" rx="3"/>
+              <rect x="340" y="208" width="14" height="14" rx="3"/><rect x="362" y="208" width="14" height="14" rx="3"/><rect x="384" y="208" width="14" height="14" rx="3"/><rect x="406" y="208" width="14" height="14" rx="3"/>
             </g>
             <text class="dg-sub" x="100" y="246">controllers, sensors</text>
             <text class="dg-sub" x="240" y="246">tills, kiosks</text>
@@ -283,13 +375,14 @@
 
       <div class="row row--flip">
         <div class="row-copy">
+          <p class="eyebrow">Post-quantum cryptography</p>
           <h2>Move to quantum-safe cryptography in stages.</h2>
           <p>The quantum transition is not a single switch, and it is not only a PKI project. It reaches applications, networks, devices, signing pipelines and every certificate between them.</p>
           <p>We start with an inventory of the cryptography you actually use, rank it by risk, test what your systems can accept, and migrate in an order you can roll back.</p>
           <a class="link-arrow" href="post-quantum">Explore post-quantum <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         </div>
         <figure class="panel">
-        <svg class="dg" viewBox="0 0 520 304" role="img" aria-labelledby="home-pq-title home-pq-desc">
+          <svg class="dg" viewBox="0 0 520 304" role="img" aria-labelledby="home-pq-title home-pq-desc">
           <title id="home-pq-title">Five parts of the estate against the six migration stages</title>
           <desc id="home-pq-desc">A grid. The rows are applications, networks, devices, signing and certificates. The columns are the six stages: discover, classify, design, validate, migrate and operate. In this illustration applications have completed three stages, networks two, devices one, signing four and certificates five. Every part passes through the same stages at its own pace.</desc>
 
@@ -304,26 +397,26 @@
           <path class="dg-dash" d="M139 74h345M139 126h345M139 178h345M139 230h345M139 282h345"/>
 
           <text x="50" y="79">Applications</text>
-          <g class="dg-leaf"><rect x="132" y="67" width="14" height="14"/><rect x="201" y="67" width="14" height="14"/><rect x="270" y="67" width="14" height="14"/></g>
-          <rect class="dg-box" x="339" y="67" width="14" height="14"/><rect class="dg-box" x="408" y="67" width="14" height="14"/><rect class="dg-box" x="477" y="67" width="14" height="14"/>
+          <g class="dg-leaf"><rect x="132" y="67" width="14" height="14" rx="3"/><rect x="201" y="67" width="14" height="14" rx="3"/><rect x="270" y="67" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="339" y="67" width="14" height="14" rx="3"/><rect class="dg-todo" x="408" y="67" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="67" width="14" height="14" rx="3"/>
 
           <text x="50" y="131">Networks</text>
-          <g class="dg-leaf"><rect x="132" y="119" width="14" height="14"/><rect x="201" y="119" width="14" height="14"/></g>
-          <rect class="dg-box" x="270" y="119" width="14" height="14"/><rect class="dg-box" x="339" y="119" width="14" height="14"/><rect class="dg-box" x="408" y="119" width="14" height="14"/><rect class="dg-box" x="477" y="119" width="14" height="14"/>
+          <g class="dg-leaf"><rect x="132" y="119" width="14" height="14" rx="3"/><rect x="201" y="119" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="270" y="119" width="14" height="14" rx="3"/><rect class="dg-todo" x="339" y="119" width="14" height="14" rx="3"/><rect class="dg-todo" x="408" y="119" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="119" width="14" height="14" rx="3"/>
 
           <text x="50" y="183">Devices</text>
-          <g class="dg-leaf"><rect x="132" y="171" width="14" height="14"/></g>
-          <rect class="dg-box" x="201" y="171" width="14" height="14"/><rect class="dg-box" x="270" y="171" width="14" height="14"/><rect class="dg-box" x="339" y="171" width="14" height="14"/><rect class="dg-box" x="408" y="171" width="14" height="14"/><rect class="dg-box" x="477" y="171" width="14" height="14"/>
+          <g class="dg-leaf"><rect x="132" y="171" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="201" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="270" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="339" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="408" y="171" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="171" width="14" height="14" rx="3"/>
 
           <text x="50" y="235">Signing</text>
-          <g class="dg-leaf"><rect x="132" y="223" width="14" height="14"/><rect x="201" y="223" width="14" height="14"/><rect x="270" y="223" width="14" height="14"/><rect x="339" y="223" width="14" height="14"/></g>
-          <rect class="dg-box" x="408" y="223" width="14" height="14"/><rect class="dg-box" x="477" y="223" width="14" height="14"/>
+          <g class="dg-leaf"><rect x="132" y="223" width="14" height="14" rx="3"/><rect x="201" y="223" width="14" height="14" rx="3"/><rect x="270" y="223" width="14" height="14" rx="3"/><rect x="339" y="223" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="408" y="223" width="14" height="14" rx="3"/><rect class="dg-todo" x="477" y="223" width="14" height="14" rx="3"/>
 
           <text x="50" y="287">Certificates</text>
-          <g class="dg-leaf"><rect x="132" y="275" width="14" height="14"/><rect x="201" y="275" width="14" height="14"/><rect x="270" y="275" width="14" height="14"/><rect x="339" y="275" width="14" height="14"/><rect x="408" y="275" width="14" height="14"/></g>
-          <rect class="dg-box" x="477" y="275" width="14" height="14"/>
+          <g class="dg-leaf"><rect x="132" y="275" width="14" height="14" rx="3"/><rect x="201" y="275" width="14" height="14" rx="3"/><rect x="270" y="275" width="14" height="14" rx="3"/><rect x="339" y="275" width="14" height="14" rx="3"/><rect x="408" y="275" width="14" height="14" rx="3"/></g>
+          <rect class="dg-todo" x="477" y="275" width="14" height="14" rx="3"/>
         </svg>
-        <figcaption class="figure-note">Illustrative view. Not customer data. A filled square is a stage completed. Every part of the estate passes through the same six stages, at its own pace.</figcaption>
+          <figcaption class="figure-note">Illustrative view. Not customer data. A filled square is a stage completed. Every part of the estate passes through the same six stages, at its own pace.</figcaption>
         </figure>
       </div>
 
@@ -331,43 +424,53 @@
   </section>
 
   <section class="section section--tint" aria-labelledby="services-h">
-    <div class="wrap split">
-      <div class="split-copy">
-        <h2 id="services-h">An experienced PKI team, alongside yours.</h2>
-        <p>Design the trust model with us, have us run the ceremonies, or hand over day-to-day operations under a written responsibility agreement. You keep policy authority, business ownership and full visibility.</p>
-        <p><a class="link-arrow" href="services">Explore professional services <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Professional services</p>
+          <h2 id="services-h">An experienced PKI team, alongside yours.</h2>
+        </div>
+        <div>
+          <p>Design the trust model with us, have us run the ceremonies, or hand over day-to-day operations under a written responsibility agreement. You keep policy authority, business ownership and full visibility.</p>
+          <p><a class="link-arrow" href="services">Explore professional services <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
+        </div>
       </div>
-      <ul class="checks">
-        <li><strong>PKI design.</strong> Trust architecture, CA hierarchy, key custody planning and certificate profiles.</li>
-        <li><strong>CA ceremonies.</strong> Root and subordinate ceremonies, issuer commissioning, renewal and rollover.</li>
-        <li><strong>Onboarding and automation.</strong> Enrolment services, lifecycle workflows and application enablement.</li>
-        <li><strong>Policy and evidence.</strong> Policy administration under change control, CPS upkeep and compliance evidence.</li>
-        <li><strong>Managed operations.</strong> Monitoring of issuing services, CRL and OCSP availability, HSM health and backups.</li>
-        <li><strong>Incidents.</strong> Triage, emergency revocation coordination, risk reviews and capacity planning.</li>
+      <ul class="cards">
+        <li class="card"><p class="card-num">01</p><h3>PKI design</h3><p>Trust architecture, CA hierarchy, key custody planning and certificate profiles.</p></li>
+        <li class="card"><p class="card-num">02</p><h3>CA ceremonies</h3><p>Root and subordinate ceremonies, issuer commissioning, renewal and rollover.</p></li>
+        <li class="card"><p class="card-num">03</p><h3>Onboarding and automation</h3><p>Enrolment services, lifecycle workflows and application enablement.</p></li>
+        <li class="card"><p class="card-num">04</p><h3>Policy and evidence</h3><p>Policy administration under change control, CPS upkeep and compliance evidence.</p></li>
+        <li class="card"><p class="card-num">05</p><h3>Managed operations</h3><p>Monitoring of issuing services, CRL and OCSP availability, HSM health and backups.</p></li>
+        <li class="card"><p class="card-num">06</p><h3>Incidents</h3><p>Triage, emergency revocation coordination, risk reviews and capacity planning.</p></li>
       </ul>
     </div>
   </section>
 
   <section class="section" aria-labelledby="estates-h">
-    <div class="wrap split">
-      <div class="split-copy">
-        <h2 id="estates-h">Built for regulated and distributed estates.</h2>
-        <p>The same trust model serves a data centre, a factory cell and a vehicle. Hierarchies follow your organisation: by region, business unit, plant, production line or fleet.</p>
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <div>
+          <p class="eyebrow">Industries and environments</p>
+          <h2 id="estates-h">Built for regulated and distributed estates.</h2>
+        </div>
+        <div>
+          <p>The same trust model serves a data centre, a factory cell and a vehicle. Hierarchies follow your organisation: by region, business unit, plant, production line or fleet.</p>
+        </div>
       </div>
-      <ul class="ruled" aria-label="Industries and environments">
-        <li><strong>Manufacturing</strong><span>Robot controllers, PLCs, sensors and production stations, segmented by plant or line</span></li>
-        <li><strong>Retail and franchise networks</strong><span>Tills, kiosks, scanners and store gateways under per-store policy</span></li>
-        <li><strong>Automotive and connected mobility</strong><span>ECU personalisation, vehicle gateways, telematics and fleet lifecycle</span></li>
-        <li><strong>Energy and utilities</strong><span>Substations, smart meters, field gateways and constrained OT zones</span></li>
-        <li><strong>Healthcare</strong><span>Clinical equipment, imaging and facility-scoped trust</span></li>
-        <li><strong>Logistics and transport</strong><span>Warehouses, asset tracking and depots with intermittent connectivity</span></li>
-        <li><strong>Enterprise branch and zero trust access</strong><span>Short-lived certificates for access agents, branch gateways and workloads</span></li>
-        <li><strong>Sovereign and air-gapped environments</strong><span>Root and issuing CAs that run with no outside connection</span></li>
+      <ul class="cards cards--4" aria-label="Industries and environments">
+        <li class="card"><h3>Manufacturing</h3><p>Robot controllers, PLCs, sensors and production stations, segmented by plant or line</p></li>
+        <li class="card"><h3>Retail and franchise networks</h3><p>Tills, kiosks, scanners and store gateways under per-store policy</p></li>
+        <li class="card"><h3>Automotive and connected mobility</h3><p>ECU personalisation, vehicle gateways, telematics and fleet lifecycle</p></li>
+        <li class="card"><h3>Energy and utilities</h3><p>Substations, smart meters, field gateways and constrained OT zones</p></li>
+        <li class="card"><h3>Healthcare</h3><p>Clinical equipment, imaging and facility-scoped trust</p></li>
+        <li class="card"><h3>Logistics and transport</h3><p>Warehouses, asset tracking and depots with intermittent connectivity</p></li>
+        <li class="card"><h3>Enterprise branch and zero trust access</h3><p>Short-lived certificates for access agents, branch gateways and workloads</p></li>
+        <li class="card"><h3>Sovereign and air-gapped environments</h3><p>Root and issuing CAs that run with no outside connection</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="band" aria-labelledby="talk-h">
+  <section class="band night" aria-labelledby="talk-h">
     <div class="wrap">
       <h2 id="talk-h">Talk to the team that builds it.</h2>
       <p>Tell us what you run today and where it needs to go. We will reply by email.</p>
@@ -380,7 +483,7 @@
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer night">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">

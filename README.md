@@ -2,7 +2,7 @@
 
 A preview of the redesigned ConfidentIQ website, for team feedback. It is not the live site.
 
-- Source: the `redesign/product-family` branch of `o-meena/confidentiq.com`.
+- Source: it started from the `redesign/product-family` branch of `o-meena/confidentiq.com`. The look and the page structure have since been redesigned in this repository, so the two no longer match.
 - Every page is marked noindex so search engines leave it alone.
 - The contact form is connected: it sends through Web3Forms with the access key in `contact.html`, and `form.js` checks the fields and sends in the background.
 - Logo options for feedback: `logo-options.html`.
